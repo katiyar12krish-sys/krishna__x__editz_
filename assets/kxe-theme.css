@@ -1,0 +1,2393 @@
+/* ==========================================================================
+   KRISHNA X EDITZ — THEME LAYER (grey/orange dark  +  white light)
+   Loaded after pro-studio.css on every page. Adds:
+     1. Theme tokens for the two modes.
+     2. Dark mode: the whole site is charcoal/orange (no white stretches).
+     3. Light mode: same design, white/ivory surfaces.
+     4. Hero orange block pattern (replaces the doll artwork).
+     5. Pricing fixes (feature text, custom quote box).
+     6. Marquee: every word separated by a line and highlighted.
+     7. The theme switch button.
+   ========================================================================== */
+
+html:root {
+  --kxe-ivory: #f3f0e8;
+  --kxe-muted: #c6c0b1;
+  --kxe-orange: #f97316;
+  --kxe-charcoal: #30383b;
+
+  /* dark mode surfaces */
+  --kxe-bg: #2f373a;
+  --kxe-bg-2: #2a3134;
+  --kxe-bg-3: #353e41;
+  --kxe-panel: #3a4347;
+  --kxe-panel-2: #434e52;
+  --kxe-line: rgba(243, 240, 232, 0.15);
+  --kxe-line-soft: rgba(243, 240, 232, 0.09);
+  --kxe-ink: #f3f0e8;
+}
+
+/* --------------------------------------------------------------------------
+   1. DARK MODE — grey + orange everywhere
+   -------------------------------------------------------------------------- */
+html[data-theme="dark"] {
+  --paper: var(--kxe-bg);
+  --paper-2: var(--kxe-bg-2);
+  --paper-3: var(--kxe-bg-3);
+  --surface: var(--kxe-panel);
+
+  --ink: var(--kxe-ink);
+  --ink-soft: #ded9cc;
+  --muted: #c6c0b1;
+  --muted-dark: #b3ada0;
+  --muted-legacy: #c6c0b1;
+
+  --line: #4b5559;
+  --line-soft: #414a4e;
+  --text: var(--kxe-ink);
+  --ink-card: var(--kxe-panel);
+  --teal-soft: rgba(249, 115, 22, 0.16);
+  --blush-soft: rgba(242, 196, 189, 0.16);
+  --orange-soft: rgba(249, 115, 22, 0.18);
+  --accent-soft: rgba(249, 115, 22, 0.18);
+}
+
+html[data-theme="dark"],
+html[data-theme="dark"] body {
+  background: var(--kxe-bg) !important;
+  color: var(--kxe-ink) !important;
+}
+
+html[data-theme="dark"] .content-wrapper,
+html[data-theme="dark"] main,
+html[data-theme="dark"] .section,
+html[data-theme="dark"] .section:nth-of-type(odd),
+html[data-theme="dark"] .section:nth-of-type(even) {
+  background: var(--kxe-bg) !important;
+  color: var(--kxe-ink) !important;
+}
+
+html[data-theme="dark"] .section {
+  border-bottom: 1px solid var(--kxe-line-soft) !important;
+}
+
+html[data-theme="dark"] .section:nth-of-type(even) {
+  background: linear-gradient(180deg, #333c3f 0%, #2c3437 100%) !important;
+}
+
+/* headings and body copy */
+html[data-theme="dark"] :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--kxe-ink);
+}
+
+html[data-theme="dark"] :is(p, li, dd, dt, blockquote) {
+  color: var(--kxe-muted);
+}
+
+html[data-theme="dark"] .section-title,
+html[data-theme="dark"] .page-hero-title,
+html[data-theme="dark"] .doc-title,
+html[data-theme="dark"] .doc-section h2,
+html[data-theme="dark"] .doc-section h3,
+html[data-theme="dark"] .krishna-story-content h2,
+html[data-theme="dark"] .krishna-story-content h3 {
+  color: var(--kxe-ink) !important;
+}
+
+html[data-theme="dark"] .section-title span,
+html[data-theme="dark"] .page-hero-title span,
+html[data-theme="dark"] .doc-title span {
+  color: var(--kxe-orange) !important;
+}
+
+html[data-theme="dark"] .section-desc,
+html[data-theme="dark"] .section-eyebrow,
+html[data-theme="dark"] .stat-subtext {
+  color: var(--kxe-muted) !important;
+}
+
+html[data-theme="dark"] .section-eyebrow,
+html[data-theme="dark"] .page-hero-eyebrow {
+  border-color: var(--kxe-line) !important;
+  background: transparent !important;
+}
+
+html[data-theme="dark"] .stat-number {
+  color: var(--kxe-ink) !important;
+}
+
+/* header */
+html[data-theme="dark"] .studio-header,
+html[data-theme="dark"] .studio-header.scrolled,
+html[data-theme="dark"] .topbar.scrolled {
+  background: rgba(36, 43, 46, 0.92) !important;
+  border-bottom: 1px solid var(--kxe-line) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .studio-nav-item {
+  color: rgba(243, 240, 232, 0.78) !important;
+}
+
+html[data-theme="dark"] .studio-nav-item:hover,
+html[data-theme="dark"] .studio-nav-item.active {
+  color: var(--kxe-ivory) !important;
+}
+
+html[data-theme="dark"] .studio-brand-name {
+  color: var(--kxe-ivory) !important;
+}
+
+html[data-theme="dark"] .studio-brand-tag {
+  color: rgba(243, 240, 232, 0.55) !important;
+}
+
+html[data-theme="dark"] .studio-header-cta {
+  background: var(--kxe-orange) !important;
+  border-color: var(--kxe-orange) !important;
+  color: #fff !important;
+}
+
+html[data-theme="dark"] .studio-header-admin {
+  background: rgba(243, 240, 232, 0.08) !important;
+  border-color: var(--kxe-line) !important;
+  color: var(--kxe-ivory) !important;
+}
+
+html[data-theme="dark"] .universal-hamburger-btn .hamburger-bar {
+  background: var(--kxe-ivory) !important;
+}
+
+/* page mastheads stay charcoal, with an orange edge */
+html[data-theme="dark"] .page-hero {
+  background: #262e31 !important;
+  border-bottom: 1px solid var(--kxe-line) !important;
+}
+
+html[data-theme="dark"] .page-hero .section-desc {
+  color: var(--kxe-muted) !important;
+}
+
+/* footer */
+html[data-theme="dark"] footer,
+html[data-theme="dark"] #footerSection {
+  background: #262e31 !important;
+  color: var(--kxe-muted) !important;
+  border-top: 1px solid var(--kxe-line) !important;
+}
+
+html[data-theme="dark"] footer :is(h1, h2, h3, h4, h5, h6, a, strong) {
+  color: var(--kxe-ivory) !important;
+}
+
+/* cards, tiles, panels */
+html[data-theme="dark"] :is(.stat-card, .main-price-card, .price-card, .pricing-card,
+  .sw-card, .perm-card, .perm-client-card, .review-card, .testimonial-card,
+  .tier-card, .work-card, .vault-card, .vault-card-item, .portfolio-item-card,
+  .faq-item, .faq-row, .booking-form-card, .contact-form-card) {
+  background: var(--kxe-panel) !important;
+  border-color: var(--kxe-line) !important;
+  box-shadow: none !important;
+}
+
+/* extra light blocks found on the home page */
+html[data-theme="dark"] .pricing-hero-banner,
+html[data-theme="dark"] #permanentClientVaultContainer {
+  background: var(--kxe-panel) !important;
+  border: 1px solid var(--kxe-line) !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+html[data-theme="dark"] .mf-input,
+html[data-theme="dark"] .mf-newsletter-form input {
+  background: rgba(243, 240, 232, 0.07) !important;
+  border: 1px solid var(--kxe-line) !important;
+  color: var(--kxe-ivory) !important;
+}
+
+html[data-theme="dark"] .mf-input::placeholder {
+  color: rgba(243, 240, 232, 0.5) !important;
+}
+
+/* --------------------------------------------------------------------------
+   2. HERO — orange block pattern instead of the doll artwork
+   -------------------------------------------------------------------------- */
+.inner-artwork-bg.hero-blocks {
+  display: grid !important;
+  grid-template-columns: repeat(6, 1fr);
+  grid-template-rows: repeat(8, 1fr);
+  gap: 10px;
+  padding: 16px;
+  background: rgba(243, 240, 232, 0.03) !important;
+  border: 1px solid rgba(243, 240, 232, 0.14) !important;
+  border-radius: 24px !important;
+  overflow: hidden;
+}
+
+.hero-blocks .hb {
+  border-radius: 6px;
+  background: rgba(243, 240, 232, 0.07);
+  animation: kxeHbIn 0.7s var(--ease) both;
+}
+
+.hero-blocks .hb-o {
+  background: var(--kxe-orange);
+}
+
+.hero-blocks .hb-b {
+  background: var(--blush);
+}
+
+.hero-blocks .hb-c {
+  background: var(--kxe-charcoal);
+  border: 1px solid rgba(243, 240, 232, 0.16);
+}
+
+.hb-1 { grid-column: 1 / 3; grid-row: 1 / 4; animation-delay: 0.15s; }
+.hb-2 { grid-column: 3 / 5; grid-row: 1 / 3; animation-delay: 0.22s; }
+.hb-3 { grid-column: 5 / 7; grid-row: 1 / 5; animation-delay: 0.29s; }
+.hb-4 { grid-column: 1 / 2; grid-row: 4 / 7; animation-delay: 0.36s; }
+.hb-5 { grid-column: 2 / 5; grid-row: 3 / 6; animation-delay: 0.43s; }
+.hb-6 { grid-column: 5 / 7; grid-row: 5 / 7; animation-delay: 0.5s; }
+.hb-7 { grid-column: 1 / 4; grid-row: 6 / 9; animation-delay: 0.57s; }
+.hb-8 { grid-column: 4 / 6; grid-row: 6 / 9; animation-delay: 0.64s; }
+.hb-9 { grid-column: 6 / 7; grid-row: 7 / 9; animation-delay: 0.71s; }
+.hb-10 { grid-column: 2 / 4; grid-row: 6 / 7; animation-delay: 0.78s; }
+
+@keyframes kxeHbIn {
+  from { opacity: 0; transform: translate3d(0, 18px, 0) scale(0.94); }
+  to { opacity: 1; transform: none; }
+}
+
+/* the sunbeam overlay reads as haze on a flat block panel */
+.stage .volumetric-sunbeams {
+  opacity: 0.25 !important;
+}
+
+@media (max-width: 1024px) {
+  .inner-artwork-bg.hero-blocks {
+    min-height: 260px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. MARQUEE — every word separated and highlighted
+   -------------------------------------------------------------------------- */
+.marquee-strip {
+  background: var(--kxe-orange) !important;
+  border-top: 3px solid #2b3336 !important;
+  border-bottom: 3px solid #2b3336 !important;
+}
+
+.marquee-item {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0 !important;
+  padding: 0 !important;
+}
+
+.marquee-item span {
+  color: #2b3336 !important;
+  -webkit-text-fill-color: currentColor !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.24em !important;
+  text-transform: uppercase !important;
+}
+
+.marquee-item span:first-child {
+  padding: 0 18px !important;
+}
+
+.marquee-divider {
+  display: inline-block !important;
+  width: 1px !important;
+  height: 15px !important;
+  margin: 0 20px 0 6px !important;
+  background: rgba(43, 51, 54, 0.45) !important;
+  vertical-align: middle !important;
+}
+
+.marquee-dot {
+  display: none !important;
+}
+
+/* --------------------------------------------------------------------------
+   4. PRICING — readable feature lines + a real quote block
+   -------------------------------------------------------------------------- */
+.main-price-card .price-feature-item {
+  font-size: 13px !important;
+  line-height: 1.5 !important;
+}
+
+html[data-theme="dark"] .main-price-card,
+html[data-theme="dark"] .price-card,
+html[data-theme="dark"] .pricing-card {
+  background: var(--kxe-panel) !important;
+  border: 1px solid var(--kxe-line) !important;
+}
+
+html[data-theme="dark"] .main-price-card.featured,
+html[data-theme="dark"] .price-card.featured,
+html[data-theme="dark"] .pricing-card.featured {
+  background: linear-gradient(180deg, #414c51 0%, #374144 100%) !important;
+  border: 1.5px solid var(--kxe-orange) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .main-price-card .price-card-title,
+html[data-theme="dark"] .main-price-card .price-card-amount {
+  color: var(--kxe-ivory) !important;
+}
+
+html[data-theme="dark"] .main-price-card .price-card-desc {
+  color: var(--kxe-muted) !important;
+}
+
+html[data-theme="dark"] .main-price-card .price-card-tagline {
+  color: #a9a396 !important;
+}
+
+html[data-theme="dark"] .main-price-card .price-feature-item {
+  color: #ece7db !important;
+}
+
+html[data-theme="dark"] .main-price-card .price-feature-check {
+  color: var(--kxe-orange) !important;
+}
+
+html[data-theme="dark"] .main-price-card .btn-price-book {
+  background: var(--kxe-orange) !important;
+  border-color: var(--kxe-orange) !important;
+  color: #fff !important;
+}
+
+html[data-theme="dark"] .main-price-card .btn-price-book:hover {
+  background: var(--kxe-ivory) !important;
+  border-color: var(--kxe-ivory) !important;
+  color: var(--kxe-charcoal) !important;
+}
+
+/* custom reference box: orange block, charcoal type, charcoal button */
+.pricing-cta-box {
+  background: var(--kxe-orange) !important;
+  border: 1px solid #e2621b !important;
+  box-shadow: none !important;
+}
+
+.pricing-cta-box h4,
+html[data-theme="dark"] .pricing-cta-box h4 {
+  color: #24292b !important;
+}
+
+.pricing-cta-box p,
+html[data-theme="dark"] .pricing-cta-box p {
+  color: rgba(36, 41, 43, 0.88) !important;
+}
+
+.pricing-cta-box .btn-wa-pricing-direct {
+  background: #2b3336 !important;
+  border: 1px solid #2b3336 !important;
+  color: var(--kxe-ivory) !important;
+  box-shadow: none !important;
+}
+
+.pricing-cta-box .btn-wa-pricing-direct:hover {
+  background: #1f2628 !important;
+  color: #fff !important;
+}
+
+/* --------------------------------------------------------------------------
+   5. LIGHT MODE — same design, white surfaces
+   -------------------------------------------------------------------------- */
+html[data-theme="light"],
+html[data-theme="light"] body {
+  background: #ffffff !important;
+  color: #30383b !important;
+}
+
+html[data-theme="light"] .content-wrapper,
+html[data-theme="light"] main,
+html[data-theme="light"] .section {
+  background: #ffffff !important;
+}
+
+html[data-theme="light"] .section:nth-of-type(even) {
+  background: linear-gradient(180deg, #fdfbf6 0%, #f8f4ec 100%) !important;
+}
+
+html[data-theme="light"] .studio-header,
+html[data-theme="light"] .studio-header.scrolled {
+  background: rgba(255, 255, 255, 0.94) !important;
+  border-bottom: 1px solid #e6e0d3 !important;
+}
+
+html[data-theme="light"] .main-price-card,
+html[data-theme="light"] .price-card,
+html[data-theme="light"] .pricing-card {
+  background: #ffffff !important;
+  border: 1px solid #e6e0d3 !important;
+}
+
+html[data-theme="light"] .main-price-card.featured,
+html[data-theme="light"] .price-card.featured {
+  background: linear-gradient(180deg, #fff5ef 0%, #ffe9dd 100%) !important;
+  border: 1.5px solid var(--kxe-orange) !important;
+}
+
+html[data-theme="light"] .main-price-card .price-feature-item {
+  color: #444f53 !important;
+}
+
+/* --------------------------------------------------------------------------
+   6. THEME SWITCH
+   -------------------------------------------------------------------------- */
+.kxe-theme-toggle {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 7px !important;
+  height: 40px !important;
+  padding: 0 14px !important;
+  border-radius: 999px !important;
+  border: 1px solid rgba(243, 240, 232, 0.28) !important;
+  background: transparent !important;
+  color: #f3f0e8 !important;
+  font-family: var(--sans, "Plus Jakarta Sans", sans-serif) !important;
+  font-size: 9.5px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  cursor: pointer !important;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease !important;
+}
+
+.kxe-theme-toggle:hover {
+  background: var(--kxe-orange) !important;
+  border-color: var(--kxe-orange) !important;
+  color: #fff !important;
+}
+
+.kxe-theme-toggle svg {
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+}
+
+html[data-theme="light"] .kxe-theme-toggle {
+  border-color: rgba(48, 56, 59, 0.24) !important;
+  color: #30383b !important;
+}
+
+html[data-theme="light"] .kxe-theme-toggle:hover {
+  background: #30383b !important;
+  border-color: #30383b !important;
+  color: #f3f0e8 !important;
+}
+
+@media (max-width: 860px) {
+  .kxe-theme-toggle {
+    padding: 0 11px !important;
+  }
+
+  .kxe-theme-toggle .kxe-theme-label {
+    display: none !important;
+  }
+}
+
+/* keep the switch reachable inside the mobile drawer too */
+html[data-theme="dark"] .universal-mobile-drawer,
+html[data-theme="dark"] .drawer-panel {
+  background: #262e31 !important;
+}
+
+html[data-theme="dark"] .universal-mobile-drawer a,
+html[data-theme="dark"] .drawer-panel a {
+  color: var(--kxe-ivory) !important;
+}
+
+/* legacy green/purple accents inside the software cards -> studio palette */
+.sw-check,
+.sw-card .sw-check {
+  color: var(--kxe-orange) !important;
+}
+
+.sw-subtitle {
+  color: #a05a34 !important;
+}
+
+html[data-theme="dark"] .sw-subtitle {
+  color: var(--kxe-muted) !important;
+}
+
+.sw-category-pill {
+  color: var(--kxe-orange) !important;
+  border-color: rgba(249, 115, 22, 0.4) !important;
+  background: rgba(249, 115, 22, 0.12) !important;
+}
+
+html[data-theme="dark"] .step-number,
+html[data-theme="dark"] .sw-check {
+  color: var(--kxe-orange) !important;
+}
+
+/* masthead corner block: solid orange, not a muddy brown */
+html[data-theme="dark"] .page-hero::before {
+  opacity: 0.92 !important;
+  background: var(--kxe-orange) !important;
+}
+
+/* ==========================================================================
+   7. HERO PHOTO — one editing-floor image instead of the block mosaic
+   ========================================================================== */
+.stage .inner-artwork-bg.hero-photo {
+  overflow: hidden !important;
+  border-radius: 12px !important;
+  background: #262e31 !important;
+}
+
+.inner-artwork-bg.hero-photo img {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 1 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  filter: saturate(1.06) contrast(1.04) brightness(0.96) !important;
+}
+
+.inner-artwork-bg.hero-photo .hero-photo-edge {
+  position: absolute !important;
+  inset: 0 !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+  border-radius: 12px !important;
+  border: 1px solid rgba(243, 240, 232, 0.16) !important;
+  background: linear-gradient(180deg, rgba(38, 46, 49, 0.05) 40%, rgba(38, 46, 49, 0.5) 100%) !important;
+}
+
+/* the base frame sat 20px outside the old mosaic — keep it on the image */
+.stage .inner-artwork-bg.hero-photo::before {
+  border-color: rgba(243, 240, 232, 0.35) !important;
+}
+
+/* ==========================================================================
+   8. DARK MODE READABILITY — grey types that died inside grey panels
+   ========================================================================== */
+
+/* hero manifesto */
+html[data-theme="dark"] .manifesto-tag {
+  color: #ff8a5c !important;
+}
+
+html[data-theme="dark"] .manifesto-body {
+  color: #ded9cc !important;
+}
+
+/* the four KPI cards */
+html[data-theme="dark"] .stat-card .stat-number,
+html[data-theme="dark"] .stat-card.emerald .stat-number,
+html[data-theme="dark"] .stat-card.gold .stat-number,
+html[data-theme="dark"] .stat-card.violet .stat-number,
+html[data-theme="dark"] .stat-card.cyan .stat-number {
+  color: #ff8a5c !important;
+  -webkit-text-fill-color: #ff8a5c !important;
+  text-shadow: none !important;
+}
+
+html[data-theme="dark"] .stat-card .stat-label {
+  color: #f3f0e8 !important;
+}
+
+html[data-theme="dark"] .stat-card .stat-subtext {
+  color: #c9c3b5 !important;
+}
+
+/* founder portrait footer strip and the verified fact sheet: orange blocks,
+   dark type, so nothing grey sits on grey any more */
+.kxe-orange-box {
+  background: var(--kxe-orange) !important;
+  border-color: #e2621b !important;
+  box-shadow: none !important;
+}
+
+.kxe-orange-box *,
+.kxe-orange-box *::before {
+  color: #241f1b !important;
+  -webkit-text-fill-color: #241f1b !important;
+  border-color: rgba(36, 31, 27, 0.22) !important;
+}
+
+.kxe-orange-box a[href*="wa.me"] {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+.kxe-orange-box a {
+  text-decoration-color: rgba(36, 31, 27, 0.5) !important;
+}
+
+/* fact-sheet tiles on the about / founder pages */
+html[data-theme="dark"] .stat-badge-box {
+  background: #3a4347 !important;
+  border: 1px solid var(--kxe-line) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .stat-badge-number {
+  -webkit-text-fill-color: currentColor !important;
+}
+
+html[data-theme="dark"] .stat-badge-label {
+  color: #f3f0e8 !important;
+}
+
+html[data-theme="dark"] .stat-badge-desc {
+  color: #c9c3b5 !important;
+}
+
+html[data-theme="light"] .stat-badge-box {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+}
+
+html[data-theme="light"] .stat-badge-label {
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .stat-badge-desc {
+  color: #566065 !important;
+}
+
+/* orange hints that sat on the orange boxes now read as charcoal instead */
+html[data-theme="dark"] .founder-skill-pill {
+  color: #f3f0e8 !important;
+  border-color: rgba(243, 240, 232, 0.24) !important;
+  background: rgba(243, 240, 232, 0.07) !important;
+}
+
+/* pricing flags: "Most Popular", "Long-Form Master", "Monthly Retainer" */
+.price-card-badge,
+.price-card-badge.retainer,
+.price-card-badge.custom,
+html[data-theme="dark"] .price-card-badge {
+  background: var(--kxe-orange) !important;
+  border: 1px solid #e2621b !important;
+  color: #241f1b !important;
+  -webkit-text-fill-color: #241f1b !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.1em !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .main-price-card .price-card-tagline,
+html[data-theme="dark"] .price-card-tagline {
+  color: #c9c3b5 !important;
+}
+
+html[data-theme="dark"] .main-price-card .price-card-desc {
+  color: #cfc9bb !important;
+}
+
+html[data-theme="dark"] .pricing-hero-banner,
+html[data-theme="dark"] .pricing-hero-desc {
+  color: #ded9cc !important;
+}
+
+html[data-theme="dark"] .pricing-hero-desc strong {
+  color: #f3f0e8 !important;
+}
+
+html[data-theme="dark"] .pricing-promo-badge,
+html[data-theme="dark"] .pricing-bargain-badge {
+  background: rgba(249, 115, 22, 0.18) !important;
+  border: 1px solid rgba(249, 115, 22, 0.5) !important;
+  color: #ffb08c !important;
+}
+
+/* permanent-client / security boxes: orange shell, dark type */
+html[data-theme="dark"] .perm-card,
+html[data-theme="dark"] .perm-client-card,
+html[data-theme="dark"] .permanent-client-card {
+  background: var(--kxe-orange) !important;
+  border-color: #e2621b !important;
+}
+
+html[data-theme="dark"] .perm-card *,
+html[data-theme="dark"] .perm-client-card *,
+html[data-theme="dark"] .permanent-client-card * {
+  color: #241f1b !important;
+  -webkit-text-fill-color: #241f1b !important;
+}
+
+/* ==========================================================================
+   9. LIGHT MODE — one white canvas, grey boxes only
+   ========================================================================== */
+html[data-theme="light"] .content-wrapper,
+html[data-theme="light"] main,
+html[data-theme="light"] .section,
+html[data-theme="light"] .section:nth-of-type(odd),
+html[data-theme="light"] .section:nth-of-type(even) {
+  background: #ffffff !important;
+}
+
+html[data-theme="light"] .section {
+  border-bottom: 1px solid #ece7db !important;
+}
+
+/* grey boxes on the white canvas */
+html[data-theme="light"] :is(.stat-card, .main-price-card, .price-card, .pricing-card,
+  .software-luxury-card, .sw-card, .review-card, .testimonial-card, .faq-item,
+  .faq-row, .channel-card, .inquiry-box, .booking-form-card, .contact-form-card,
+  .tier-card, .portfolio-item-card) {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .main-price-card.featured,
+html[data-theme="light"] .price-card.featured,
+html[data-theme="light"] .pricing-card.featured {
+  background: #fff1e8 !important;
+  border: 1.5px solid var(--kxe-orange) !important;
+}
+
+/* headings and body on the white canvas */
+html[data-theme="light"] .section-title,
+html[data-theme="light"] .page-hero-title,
+html[data-theme="light"] #permanent-clients-section .section-title,
+html[data-theme="light"] .software-demo-suite > h2,
+html[data-theme="light"] .inquiry-title {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .section-desc,
+html[data-theme="light"] .section-eyebrow,
+html[data-theme="light"] .stat-subtext,
+html[data-theme="light"] .pricing-hero-desc,
+html[data-theme="light"] .software-demo-suite > p {
+  color: #566065 !important;
+  -webkit-text-fill-color: #566065 !important;
+}
+
+html[data-theme="light"] .section-eyebrow {
+  border-color: #e3ded1 !important;
+  background: #f7f4ee !important;
+}
+
+/* stat cards on white */
+html[data-theme="light"] .stat-card .stat-number {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .stat-card .stat-label {
+  color: var(--kxe-orange) !important;
+}
+
+/* flat 20% OFF banner: the cream copy was invisible on white */
+html[data-theme="light"] .pricing-hero-banner {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+}
+
+html[data-theme="light"] .pricing-hero-desc {
+  color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .pricing-hero-desc strong {
+  color: #241f1b !important;
+}
+
+html[data-theme="light"] .pricing-promo-badge {
+  background: var(--kxe-orange) !important;
+  color: #ffffff !important;
+  border-color: #e2621b !important;
+}
+
+html[data-theme="light"] .pricing-bargain-badge {
+  background: #ece7db !important;
+  color: #2f373a !important;
+  border-color: #ded7c8 !important;
+}
+
+/* software cards: ticks, titles and copy were lost on white */
+html[data-theme="light"] .software-luxury-card .sw-title,
+html[data-theme="light"] .software-luxury-card h3 {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .software-luxury-card .sw-subtitle {
+  color: #a34a1c !important;
+}
+
+html[data-theme="light"] .software-luxury-card .sw-paragraph,
+html[data-theme="light"] .software-luxury-card .sw-features-list li {
+  color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .software-luxury-card .sw-check {
+  color: var(--kxe-orange) !important;
+}
+
+html[data-theme="light"] .software-luxury-card .sw-edition-tag {
+  background: #ece7db !important;
+  color: #2f373a !important;
+  border-color: #ded7c8 !important;
+}
+
+/* contact form box */
+html[data-theme="light"] .inquiry-box {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .inquiry-title {
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .inquiry-subtitle,
+html[data-theme="light"] .form-label {
+  color: #4a555a !important;
+}
+
+html[data-theme="light"] .form-input,
+html[data-theme="light"] .form-select,
+html[data-theme="light"] .form-textarea {
+  background: #ffffff !important;
+  border: 1px solid #ddd7c9 !important;
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .form-input::placeholder,
+html[data-theme="light"] .form-textarea::placeholder {
+  color: #8b8778 !important;
+}
+
+html[data-theme="dark"] .inquiry-box {
+  background: var(--kxe-panel) !important;
+  border: 1px solid var(--kxe-line) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .inquiry-title {
+  color: var(--kxe-ivory) !important;
+}
+
+html[data-theme="dark"] .inquiry-subtitle,
+html[data-theme="dark"] .form-label {
+  color: #c9c3b5 !important;
+}
+
+html[data-theme="dark"] .form-input,
+html[data-theme="dark"] .form-select,
+html[data-theme="dark"] .form-textarea {
+  background: rgba(243, 240, 232, 0.07) !important;
+  border: 1px solid var(--kxe-line) !important;
+  color: var(--kxe-ivory) !important;
+}
+
+/* light hero: plain white stage, charcoal type, orange accents */
+html[data-theme="light"] .stage {
+  background: #ffffff !important;
+  background-image: none !important;
+}
+
+html[data-theme="light"] .stage::after {
+  background: none !important;
+}
+
+html[data-theme="light"] .stage .title-row-krishna,
+html[data-theme="light"] .stage .title-editz-text {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .stage .manifesto-tag {
+  color: #a34a1c !important;
+  border-color: #e3ded1 !important;
+  background: #f7f4ee !important;
+}
+
+html[data-theme="light"] .stage .manifesto-body {
+  color: #4a555a !important;
+}
+
+html[data-theme="light"] .marquee-strip {
+  background-image: none !important;
+  background-color: var(--kxe-orange) !important;
+}
+
+html[data-theme="dark"] .marquee-strip {
+  background-image: none !important;
+  background-color: var(--kxe-orange) !important;
+}
+
+/* software demo cards keep a dark canvas — keep their copy light in both modes */
+.software-demo-suite div[style*="linear-gradient(145deg"] p,
+.software-demo-suite div[style*="linear-gradient(145deg"] span,
+.software-demo-suite div[style*="linear-gradient(145deg"] div {
+  color: #ded8ca !important;
+}
+
+.software-demo-suite div[style*="linear-gradient(145deg"] h3 {
+  color: #f3f0e8 !important;
+}
+
+html[data-theme="light"] .channel-card .channel-title,
+html[data-theme="light"] .channel-card .channel-action {
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .channel-card .channel-handle {
+  color: #a34a1c !important;
+}
+
+/* keep the mobile drawer above the header in both modes */
+html[data-theme="light"] .universal-mobile-drawer,
+html[data-theme="light"] .drawer-panel {
+  background: #ffffff !important;
+}
+
+html[data-theme="light"] .universal-mobile-drawer a,
+html[data-theme="light"] .drawer-panel a {
+  color: #2f373a !important;
+}
+
+/* ==========================================================================
+   10. ROUND 3 FIXES — readable text, clean marquee, full hero photo
+   ========================================================================== */
+
+/* --- hero photo: landscape shot, whole frame visible, taller panel -------- */
+.stage .inner-artwork-bg.hero-photo {
+  height: clamp(340px, 54vh, 520px) !important;
+}
+
+.inner-artwork-bg.hero-photo img {
+  object-position: center center !important;
+  filter: saturate(1.04) contrast(1.03) brightness(0.98) !important;
+}
+
+@media (min-width: 1025px) {
+  .stage {
+    padding-bottom: 20px !important;
+  }
+
+  .stage .inner-artwork-bg.hero-photo {
+    height: clamp(360px, 58vh, 560px) !important;
+  }
+
+  .stage .hero-rail {
+    height: clamp(360px, 58vh, 560px) !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .stage .inner-artwork-bg.hero-photo {
+    height: clamp(240px, 40vh, 340px) !important;
+  }
+}
+
+/* --- marquee: no gradient text block, thin clean dividers ---------------- */
+.marquee-item span,
+.marquee-item span:first-child {
+  background: none !important;
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  color: #2b3336 !important;
+  -webkit-text-fill-color: #2b3336 !important;
+}
+
+.marquee-divider {
+  width: 1px !important;
+  height: 12px !important;
+  margin: 0 22px !important;
+  border: 0 !important;
+  background: rgba(43, 51, 54, 0.3) !important;
+}
+
+html[data-theme="light"] .marquee-strip {
+  border-top-color: #241f1b !important;
+  border-bottom-color: #241f1b !important;
+}
+
+html[data-theme="light"] .marquee-divider {
+  background: rgba(255, 255, 255, 0.55) !important;
+}
+
+html[data-theme="light"] .marquee-item span,
+html[data-theme="light"] .marquee-item span:first-child {
+  color: #241f1b !important;
+  -webkit-text-fill-color: #241f1b !important;
+}
+
+/* --- signature client proofs: brighter copy on the dark band ------------- */
+#works-section .section-title,
+#works-section h2 {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+#works-section .section-desc,
+#works-section > .container > .section-header p {
+  color: rgba(243, 240, 232, 0.9) !important;
+  -webkit-text-fill-color: rgba(243, 240, 232, 0.9) !important;
+}
+
+#works-section .section-eyebrow {
+  color: #f2c4bd !important;
+  -webkit-text-fill-color: #f2c4bd !important;
+}
+
+/* --- services page cards: readable lists in both themes ------------------ */
+.sorexa-service-card .service-feature-list li,
+.sorexa-service-card .service-snippet {
+  color: #ece7db !important;
+}
+
+.sorexa-service-card .service-action-btn {
+  background: rgba(243, 240, 232, 0.06) !important;
+  border: 1px solid rgba(243, 240, 232, 0.2) !important;
+  color: #f3f0e8 !important;
+}
+
+html[data-theme="light"] .sorexa-service-card {
+  background: #f3f1ec !important;
+  border-color: #e3ded1 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .sorexa-service-card .service-title {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .sorexa-service-card .service-snippet,
+html[data-theme="light"] .sorexa-service-card .service-feature-list li {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .sorexa-service-card .service-action-btn {
+  background: #ffffff !important;
+  border: 1px solid #ded7c8 !important;
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .sorexa-service-card .service-action-btn span {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+/* --- software stack demo cards (light theme keeps them light) ----------- */
+html[data-theme="light"] .software-demo-suite div[style*="linear-gradient(145deg"] {
+  background: #f3f1ec !important;
+  border-color: #e3ded1 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .software-demo-suite div[style*="linear-gradient(145deg"] h3 {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .software-demo-suite div[style*="linear-gradient(145deg"] p {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .software-demo-suite div[style*="linear-gradient(145deg"] div[style*="dashed"] {
+  color: #4a555a !important;
+  -webkit-text-fill-color: #4a555a !important;
+}
+
+.software-demo-suite div[style*="linear-gradient(145deg"] p {
+  color: #efeade !important;
+  -webkit-text-fill-color: #efeade !important;
+}
+
+.software-demo-suite div[style*="linear-gradient(145deg"] div[style*="dashed"] {
+  color: #ded8ca !important;
+  -webkit-text-fill-color: #ded8ca !important;
+}
+
+/* --- portfolio / page hero heading: no double paint of the gradient span - */
+.portfolio-hero-title span,
+.page-hero-title span {
+  background: none !important;
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  -webkit-text-fill-color: currentColor !important;
+  text-shadow: none !important;
+  animation: none !important;
+}
+
+html[data-theme="light"] .portfolio-hero-title,
+html[data-theme="light"] .page-hero-title {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .portfolio-hero-title span,
+html[data-theme="light"] .page-hero-title span {
+  color: var(--kxe-orange) !important;
+  -webkit-text-fill-color: var(--kxe-orange) !important;
+}
+
+html[data-theme="dark"] .portfolio-hero-title span,
+html[data-theme="dark"] .page-hero-title span {
+  color: #f2c4bd !important;
+  -webkit-text-fill-color: #f2c4bd !important;
+}
+
+/* --- pricing banner in light mode stays light ---------------------------- */
+html[data-theme="light"] .pricing-hero-banner {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+}
+
+html[data-theme="light"] .pricing-hero-banner .pricing-hero-desc {
+  color: #33403f !important;
+  -webkit-text-fill-color: #33403f !important;
+}
+
+html[data-theme="dark"] .pricing-hero-banner .pricing-hero-desc {
+  color: #e6e1d4 !important;
+  -webkit-text-fill-color: #e6e1d4 !important;
+}
+
+html[data-theme="dark"] .software-demo-suite div[style*="linear-gradient(145deg"] {
+  background: #3a4347 !important;
+  border-color: #4b5559 !important;
+  box-shadow: none !important;
+}
+
+/* --- pricing page promo banner (inline dark gradient stayed dark) -------- */
+html[data-theme="light"] .pricing-promo-card {
+  background: #f3f1ec !important;
+  border: 1.5px solid #ded7c8 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .pricing-promo-card p,
+html[data-theme="light"] .pricing-promo-card p strong,
+html[data-theme="light"] .pricing-promo-card p * {
+  color: #33403f !important;
+  -webkit-text-fill-color: #33403f !important;
+}
+
+html[data-theme="light"] .pricing-promo-card span {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+  background: #ece7db !important;
+  border-color: #ded7c8 !important;
+}
+
+html[data-theme="light"] .pricing-promo-card span:first-child,
+html[data-theme="dark"] .pricing-promo-card span:first-child {
+  background: var(--kxe-orange) !important;
+  border-color: #e2621b !important;
+  color: #241f1b !important;
+  -webkit-text-fill-color: #241f1b !important;
+}
+
+html[data-theme="dark"] .pricing-promo-card {
+  background: #3a4347 !important;
+  border: 1.5px solid #4b5559 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .pricing-promo-card p,
+html[data-theme="dark"] .pricing-promo-card p strong,
+html[data-theme="dark"] .pricing-promo-card p * {
+  color: #ece7db !important;
+  -webkit-text-fill-color: #ece7db !important;
+}
+
+html[data-theme="dark"] .pricing-promo-card span {
+  background: rgba(249, 115, 22, 0.18) !important;
+  border-color: rgba(249, 115, 22, 0.5) !important;
+  color: #ffb08c !important;
+  -webkit-text-fill-color: #ffb08c !important;
+}
+
+/* ==========================================================================
+   11. ROUND 4 FIXES — grey/orange panels, full hero photo, admin theme
+   ========================================================================== */
+
+/* --- hero: remove the four side blocks, give the photo room under header - */
+.hero-rail,
+.hero-rail .rail-block,
+.stage .hero-rail {
+  display: none !important;
+}
+
+@media (min-width: 1025px) {
+  .stage {
+    grid-template-columns: minmax(0, 1.04fr) minmax(0, 0.96fr) !important;
+    padding-top: clamp(96px, 10vh, 132px) !important;
+  }
+}
+
+@media (max-width: 1024px) {
+  .stage {
+    padding-top: clamp(82px, 11vh, 108px) !important;
+  }
+}
+
+.stage .inner-artwork-bg.hero-photo,
+.inner-artwork-bg.hero-photo img,
+.inner-artwork-bg.hero-photo .hero-photo-edge {
+  border-radius: 16px !important;
+}
+
+/* --- production pipeline steps: charcoal panels, not brown -------------- */
+.pipeline-step {
+  background: #3a4347 !important;
+  border-left-color: #4b5559 !important;
+  border-right-color: #4b5559 !important;
+  border-bottom-color: #4b5559 !important;
+  backdrop-filter: none !important;
+  box-shadow: none !important;
+}
+
+.pipeline-step .step-title {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+.pipeline-step .step-desc {
+  color: #ded9cc !important;
+  -webkit-text-fill-color: #ded9cc !important;
+}
+
+html[data-theme="light"] .pipeline-step {
+  background: #f3f1ec !important;
+  border-left-color: #e3ded1 !important;
+  border-right-color: #e3ded1 !important;
+  border-bottom-color: #e3ded1 !important;
+}
+
+html[data-theme="light"] .pipeline-step .step-title {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .pipeline-step .step-desc {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+/* --- portfolio: 4 editing engines banner -------------------------------- */
+.master-engines-banner {
+  background: #3a4347 !important;
+  border: 1px solid #4b5559 !important;
+  box-shadow: none !important;
+}
+
+.master-engines-banner h2 {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+.master-engines-banner p {
+  color: #ded9cc !important;
+  -webkit-text-fill-color: #ded9cc !important;
+}
+
+.engine-card {
+  background: #2f373a !important;
+  border: 1px solid #4b5559 !important;
+}
+
+.engine-name {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+.engine-desc {
+  color: #c9c3b5 !important;
+  -webkit-text-fill-color: #c9c3b5 !important;
+}
+
+html[data-theme="light"] .master-engines-banner {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+}
+
+html[data-theme="light"] .master-engines-banner h2 {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .master-engines-banner p {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .engine-card {
+  background: #ece7db !important;
+  border: 1px solid #ded7c8 !important;
+}
+
+html[data-theme="light"] .engine-name {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .engine-desc {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .engine-role {
+  color: #c2410c !important;
+}
+
+/* --- portfolio: conversion call to action ------------------------------ */
+.portfolio-cta-section {
+  background: #3a4347 !important;
+  border: 1px solid #4b5559 !important;
+  box-shadow: none !important;
+}
+
+.portfolio-cta-title {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+.portfolio-cta-desc {
+  color: #ded9cc !important;
+  -webkit-text-fill-color: #ded9cc !important;
+}
+
+html[data-theme="light"] .portfolio-cta-section {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+}
+
+html[data-theme="light"] .portfolio-cta-title {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .portfolio-cta-desc {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+/* --- reviews: heading, description and card authors -------------------- */
+#reviews-section .section-header {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] #reviews-section .section-title {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+html[data-theme="light"] #reviews-section .section-title {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="dark"] #reviews-section .section-desc {
+  color: rgba(243, 240, 232, 0.85) !important;
+  -webkit-text-fill-color: rgba(243, 240, 232, 0.85) !important;
+}
+
+html[data-theme="light"] #reviews-section .section-desc {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+html[data-theme="light"] #reviews-section .section-eyebrow {
+  color: #c2410c !important;
+  -webkit-text-fill-color: #c2410c !important;
+  background: #f7f5ef !important;
+}
+
+.testimonial-card .t-name,
+.review-card .t-name {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+.testimonial-card .t-role {
+  color: #c9c3b5 !important;
+  -webkit-text-fill-color: #c9c3b5 !important;
+}
+
+html[data-theme="light"] .testimonial-card .t-name,
+html[data-theme="light"] .review-card .t-name {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .testimonial-card .t-role {
+  color: #4a555a !important;
+  -webkit-text-fill-color: #4a555a !important;
+}
+
+html[data-theme="light"] .testimonial-card .t-quote {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+/* --- admin command center overlay: site theme, not brown/gold ----------- */
+html[data-theme="dark"] .admin-modal-backdrop {
+  background: rgba(20, 24, 26, 0.92) !important;
+}
+
+html[data-theme="dark"] .admin-modal-dialog {
+  background: #2f373a !important;
+  border: 1.5px solid #4b5559 !important;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8) !important;
+}
+
+html[data-theme="dark"] .admin-modal-header {
+  background: #2a3134 !important;
+  border-bottom: 1px solid #4b5559 !important;
+}
+
+html[data-theme="dark"] .admin-header-brand {
+  color: #f3f0e8 !important;
+}
+
+html[data-theme="dark"] .adm-stat-card {
+  background: #3a4347 !important;
+  border: 1px solid #4b5559 !important;
+}
+
+html[data-theme="dark"] .adm-stat-num {
+  color: #ff8a5c !important;
+}
+
+html[data-theme="dark"] .adm-tab-btn {
+  background: transparent !important;
+  border: 1px solid #4b5559 !important;
+  color: #ded9cc !important;
+}
+
+html[data-theme="dark"] .adm-tab-btn.active {
+  background: var(--kxe-orange) !important;
+  border-color: #e2621b !important;
+  color: #241f1b !important;
+}
+
+html[data-theme="dark"] .admin-controls-bar {
+  border-bottom: 1px solid #4b5559 !important;
+}
+
+html[data-theme="dark"] .pin-input,
+html[data-theme="dark"] .adm-search,
+html[data-theme="dark"] .adm-filter {
+  background: #232b2e !important;
+  border: 1.5px solid #4b5559 !important;
+  color: #f3f0e8 !important;
+}
+
+html[data-theme="dark"] .lock-icon-wrap {
+  background: rgba(249, 115, 22, 0.16) !important;
+  border: 1.5px solid rgba(249, 115, 22, 0.5) !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .btn-unlock {
+  background: var(--kxe-orange) !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="dark"] .adm-table th {
+  background: #2a3134 !important;
+  color: #ded9cc !important;
+  border-color: #4b5559 !important;
+}
+
+html[data-theme="dark"] .adm-table td {
+  color: #ece7db !important;
+  border-color: #414a4e !important;
+}
+
+html[data-theme="light"] .admin-modal-backdrop {
+  background: rgba(36, 31, 27, 0.55) !important;
+}
+
+html[data-theme="light"] .admin-modal-dialog {
+  background: #ffffff !important;
+  border: 1.5px solid #e3ded1 !important;
+  box-shadow: 0 30px 80px rgba(36, 31, 27, 0.25) !important;
+}
+
+html[data-theme="light"] .admin-modal-header {
+  background: #f7f5ef !important;
+  border-bottom: 1px solid #e3ded1 !important;
+}
+
+html[data-theme="light"] .admin-header-brand {
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .admin-lockscreen h3 {
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .admin-lockscreen p {
+  color: #4a555a !important;
+}
+
+html[data-theme="light"] .adm-stat-card {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+}
+
+html[data-theme="light"] .adm-stat-title {
+  color: #5a6469 !important;
+}
+
+html[data-theme="light"] .adm-stat-num {
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .adm-tab-btn {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+  color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .adm-tab-btn.active {
+  background: var(--kxe-orange) !important;
+  border-color: var(--kxe-orange) !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] .admin-controls-bar {
+  border-bottom: 1px solid #ece7db !important;
+}
+
+html[data-theme="light"] .pin-input,
+html[data-theme="light"] .adm-search,
+html[data-theme="light"] .adm-filter {
+  background: #f3f1ec !important;
+  border: 1.5px solid #ded7c8 !important;
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .lock-icon-wrap {
+  background: #fff1e8 !important;
+  border: 1.5px solid #f6c4ac !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .btn-unlock {
+  background: var(--kxe-orange) !important;
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] .adm-table th {
+  background: #f3f1ec !important;
+  color: #3f4a4f !important;
+  border-color: #e3ded1 !important;
+}
+
+html[data-theme="light"] .adm-table td {
+  color: #2f373a !important;
+  border-color: #ece7db !important;
+}
+
+html[data-theme="light"] .admin-modal-body [style*="color: var(--muted)"] {
+  color: #4a555a !important;
+}
+
+/* --- admin: festival calendar view -------------------------------------- */
+.adm-fest-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.adm-fest-kicker {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--kxe-orange);
+}
+
+.adm-fest-status {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.adm-fest-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.adm-fest-btn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+  background: rgba(249, 115, 22, 0.14);
+  border: 1px solid rgba(249, 115, 22, 0.5);
+  color: #ff8a5c;
+}
+
+.adm-fest-btn.danger {
+  background: rgba(239, 68, 68, 0.12);
+  border-color: rgba(239, 68, 68, 0.45);
+  color: #fca5a5;
+}
+
+.adm-fest-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.adm-fest-card {
+  background: #3a4347;
+  border: 1px solid #4b5559;
+  border-left: 3px solid var(--kxe-orange);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+
+.adm-fest-card.alt {
+  border-left-color: #f2c4bd;
+}
+
+.adm-fest-tag {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #ded9cc;
+  margin-bottom: 10px;
+}
+
+.adm-fest-icon {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.adm-fest-name {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  color: #f3f0e8;
+}
+
+.adm-fest-dates {
+  font-size: 12.5px;
+  color: #c9c3b5;
+  margin-top: 4px;
+}
+
+.adm-fest-discount {
+  font-size: 13px;
+  font-weight: 800;
+  color: #ff8a5c;
+  margin-top: 8px;
+}
+
+.adm-fest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.adm-fest-chip {
+  background: #3a4347;
+  border: 1px solid #4b5559;
+  border-radius: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: border-color 200ms ease, transform 200ms ease;
+}
+
+.adm-fest-chip:hover {
+  border-color: var(--kxe-orange);
+  transform: translateY(-2px);
+}
+
+.adm-fest-chip.on {
+  border-color: var(--kxe-orange);
+  box-shadow: inset 0 0 0 1px var(--kxe-orange);
+}
+
+.adm-fest-chip .cf-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #f3f0e8;
+}
+
+.adm-fest-chip .cf-meta {
+  font-size: 11.5px;
+  color: #c9c3b5;
+  margin-top: 3px;
+}
+
+.adm-fest-chip .cf-off {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #ff8a5c;
+  margin-top: 4px;
+}
+
+html[data-theme="light"] .adm-fest-bar {
+  border-bottom-color: #ece7db;
+}
+
+html[data-theme="light"] .adm-fest-status {
+  color: #4a555a;
+}
+
+html[data-theme="light"] .adm-fest-btn {
+  background: #fff1e8;
+  border-color: #f6c4ac;
+  color: #c2410c;
+}
+
+html[data-theme="light"] .adm-fest-btn.danger {
+  background: #fdecec;
+  border-color: #f6b8b8;
+  color: #b91c1c;
+}
+
+html[data-theme="light"] .adm-fest-card,
+html[data-theme="light"] .adm-fest-chip {
+  background: #f3f1ec;
+  border-color: #e3ded1;
+}
+
+html[data-theme="light"] .adm-fest-card {
+  border-left-color: var(--kxe-orange);
+}
+
+html[data-theme="light"] .adm-fest-card.alt {
+  border-left-color: #b98a7c;
+}
+
+html[data-theme="light"] .adm-fest-tag,
+html[data-theme="light"] .adm-fest-dates,
+html[data-theme="light"] .adm-fest-chip .cf-meta {
+  color: #4a555a;
+}
+
+html[data-theme="light"] .adm-fest-name,
+html[data-theme="light"] .adm-fest-chip .cf-name {
+  color: #2f373a;
+}
+
+html[data-theme="light"] .adm-fest-discount,
+html[data-theme="light"] .adm-fest-chip .cf-off {
+  color: #c2410c;
+}
+/* ==========================================================================
+   12. ROUND 5 FIXES — light page heroes, bio pages, marquee, share modal
+   ========================================================================== */
+
+/* --- page hero (pricing, services, etc.): dark band turned light --------- */
+html[data-theme="light"] .page-hero {
+  background: #f7f5ef !important;
+  border: 1px solid #ece7db !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .page-hero .page-hero-title,
+html[data-theme="light"] .page-hero h1,
+html[data-theme="light"] .page-hero h2 {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .page-hero .page-hero-desc,
+html[data-theme="light"] .page-hero p {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .page-hero .section-eyebrow {
+  color: #c2410c !important;
+  -webkit-text-fill-color: #c2410c !important;
+  background: #fff1e8 !important;
+  border-color: #f6c4ac !important;
+}
+
+html[data-theme="dark"] .page-hero .page-hero-title,
+html[data-theme="dark"] .page-hero h1,
+html[data-theme="dark"] .page-hero h2 {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+html[data-theme="dark"] .page-hero .page-hero-desc,
+html[data-theme="dark"] .page-hero p {
+  color: #ded9cc !important;
+  -webkit-text-fill-color: #ded9cc !important;
+}
+
+/* --- marquee strip: light band in light mode --------------------------- */
+html[data-theme="light"] .marquee-strip {
+  background: linear-gradient(90deg, #fff3ea 0%, #ffe7d8 50%, #fff3ea 100%) !important;
+  border-top: 1px solid #e3ded1 !important;
+  border-bottom: 1px solid #e3ded1 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="dark"] .marquee-strip {
+  background: linear-gradient(90deg, #2a3134 0%, #333c3f 50%, #2a3134 100%) !important;
+  border-top: 1px solid #4b5559 !important;
+  border-bottom: 1px solid #4b5559 !important;
+  box-shadow: none !important;
+}
+
+/* --- share section modal: light surface in light mode ------------------ */
+html[data-theme="light"] #sectionShareModal > div {
+  background: #ffffff !important;
+  border: 1.5px solid #e3ded1 !important;
+  box-shadow: 0 25px 70px rgba(36, 31, 27, 0.2) !important;
+}
+
+html[data-theme="light"] #shareModalTitle {
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] #shareModalDesc {
+  color: #4a555a !important;
+}
+
+html[data-theme="light"] #shareDirectUrlInput {
+  background: #f3f1ec !important;
+  border: 1px solid #ded7c8 !important;
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] #btnShareDedicatedPage {
+  background: #f3f1ec !important;
+  border: 1px solid #ded7c8 !important;
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] #sectionShareModal > div > div > button {
+  color: #4a555a !important;
+}
+
+/* --- biography pages (about / founder): inline white text on white ----- */
+html[data-theme="light"] .kxe-bio-page :is(h1, h2, h3, h4) {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .kxe-bio-page p,
+html[data-theme="light"] .kxe-bio-page li,
+html[data-theme="light"] .kxe-bio-page .stat-badge-desc {
+  color: #3f4a4f !important;
+  -webkit-text-fill-color: #3f4a4f !important;
+}
+
+html[data-theme="light"] .kxe-bio-page [style*="rgba(14, 18, 27"],
+html[data-theme="light"] .kxe-bio-page [style*="rgba(14,18,27"],
+html[data-theme="light"] .kxe-bio-page [style*="rgba(22, 16, 12"],
+html[data-theme="light"] .kxe-bio-page [style*="rgba(28, 21, 14"],
+html[data-theme="light"] .kxe-bio-page [style*="rgba(28,21,14"] {
+  background: #f3f1ec !important;
+  border-color: #e3ded1 !important;
+  box-shadow: none !important;
+}
+
+/* --- portfolio founder panel: dark brown block ------------------------- */
+.kxe-portfolio-page [style*="rgba(28,21,14"],
+.kxe-portfolio-page [style*="rgba(28, 21, 14"] {
+  background: #3a4347 !important;
+  border: 1px solid #4b5559 !important;
+  box-shadow: none !important;
+}
+
+.kxe-portfolio-page .founder-executive-grid h3,
+.kxe-portfolio-page .founder-executive-grid p,
+.kxe-portfolio-page .founder-executive-grid strong {
+  color: #f3f0e8 !important;
+}
+
+.kxe-portfolio-page .founder-executive-grid p[style*="#D1D5DB"] {
+  color: #ded9cc !important;
+}
+
+html[data-theme="light"] .kxe-portfolio-page [style*="rgba(28,21,14"],
+html[data-theme="light"] .kxe-portfolio-page [style*="rgba(28, 21, 14"] {
+  background: #f3f1ec !important;
+  border: 1px solid #e3ded1 !important;
+}
+
+html[data-theme="light"] .kxe-portfolio-page .founder-executive-grid h3,
+html[data-theme="light"] .kxe-portfolio-page .founder-executive-grid p,
+html[data-theme="light"] .kxe-portfolio-page .founder-executive-grid strong {
+  color: #2f373a !important;
+}
+
+html[data-theme="light"] .kxe-portfolio-page .founder-executive-grid p[style*="#D1D5DB"] {
+  color: #3f4a4f !important;
+}
+/* inline dark panels written by the retint script must turn light too */
+html[data-theme="light"] .kxe-bio-page [style*="rgba(58, 67, 71"],
+html[data-theme="light"] .kxe-bio-page [style*="rgba(58,67,71"],
+html[data-theme="light"] .kxe-portfolio-page [style*="rgba(58, 67, 71"],
+html[data-theme="light"] .kxe-portfolio-page [style*="rgba(58,67,71"] {
+  background: #f3f1ec !important;
+  border-color: #e3ded1 !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="light"] .kxe-bio-page h4[style*="#FFF"],
+html[data-theme="light"] .kxe-bio-page h4[style*="#FFFFFF"] {
+  color: #2f373a !important;
+  -webkit-text-fill-color: #2f373a !important;
+}
+
+html[data-theme="light"] .kxe-bio-page [style*="color: #9CA3AF"] {
+  color: #4a555a !important;
+}
+
+html[data-theme="light"] .kxe-bio-page [style*="#CFC3AC"] {
+  color: #3f4a4f !important;
+}
+/* ==========================================================================
+   13. STAT CARDS — readable labels + no leftover brown/orange corner patch
+   ========================================================================== */
+
+/* the 9px letterspaced label was too small and too dim to read */
+html[data-theme="dark"] .stat-card .stat-label,
+html[data-theme="light"] .stat-card .stat-label {
+  font-size: 12px !important;
+  letter-spacing: 0.16em !important;
+  line-height: 1.5 !important;
+  opacity: 1 !important;
+}
+
+html[data-theme="dark"] .stat-card .stat-label {
+  color: #f3f0e8 !important;
+  -webkit-text-fill-color: #f3f0e8 !important;
+}
+
+html[data-theme="light"] .stat-card .stat-label {
+  color: #b8410a !important;
+  -webkit-text-fill-color: #b8410a !important;
+}
+
+html[data-theme="dark"] .stat-card .stat-subtext {
+  color: #ded9cc !important;
+  -webkit-text-fill-color: #ded9cc !important;
+  font-size: 13.5px !important;
+}
+
+html[data-theme="light"] .stat-card .stat-subtext {
+  color: #465156 !important;
+  -webkit-text-fill-color: #465156 !important;
+  font-size: 13.5px !important;
+}
+
+/* drop the faded orange triangle in the bottom-right corner */
+html[data-theme="dark"] .stat-card::after,
+html[data-theme="light"] .stat-card::after {
+  display: none !important;
+}
+
+html[data-theme="dark"] .stat-card::before,
+html[data-theme="light"] .stat-card::before {
+  background: none !important;
+}
+/* ==========================================================================
+   14. VIDEO THEATER — FULL ENGLISH EDIT BREAKDOWN (one per video)
+   ========================================================================== */
+.kxe-vdetail {
+  margin: 30px 0 40px;
+  padding-top: 26px;
+  border-top: 1px solid rgba(243, 240, 232, 0.14);
+}
+
+.kxe-vdetail-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.kxe-vdetail-title {
+  font-family: var(--sans, sans-serif);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #f97316;
+}
+
+.kxe-vdetail-note {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(243, 240, 232, 0.55);
+}
+
+.kxe-vdetail-lead {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #ded9cc;
+  margin: 0 0 22px;
+  max-width: 900px;
+}
+
+.kxe-vdetail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+}
+
+.kxe-vdetail-card {
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid rgba(243, 240, 232, 0.12);
+  border-left: 3px solid rgba(249, 115, 22, 0.65);
+  border-radius: 14px;
+  padding: 18px 20px;
+}
+
+.kxe-vdetail-card h4 {
+  font-family: var(--sans, sans-serif);
+  font-size: 11.5px;
+  font-weight: 900;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #f3f0e8;
+  margin: 0 0 10px;
+}
+
+.kxe-vdetail-card p {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #c6c0b1;
+  margin: 0;
+}
+
+.kxe-vdetail-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.kxe-vdetail-card li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #c6c0b1;
+}
+
+.kxe-vdetail-card li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #f97316;
+}
+
+/* the my-work theater sits on its own dark panel */
+#workTheaterModal .kxe-vdetail { border-top-color: rgba(255, 255, 255, 0.12); }
+#workTheaterModal .kxe-vdetail-lead { color: #cfd6dd; }
+#workTheaterModal .kxe-vdetail-card { background: rgba(255, 255, 255, 0.05); }
+#workTheaterModal .kxe-vdetail-card p,
+#workTheaterModal .kxe-vdetail-card li { color: #c3cbd3; }
+#workTheaterModal .kxe-vdetail-card h4 { color: #f3f0e8; }
+
+/* ==========================================================================
+   15. SERVICE BREAKDOWN FULL VIEW — SAME THEME AS THE WEBSITE
+   ========================================================================== */
+#fullscreenServiceView.fullscreen-stage-view {
+  background: var(--kxe-bg) !important;
+}
+
+html[data-theme="light"] #fullscreenServiceView.fullscreen-stage-view {
+  background: #f4f1ea !important;
+}
+
+#fullscreenServiceView .fullscreen-topbar {
+  background: var(--kxe-panel) !important;
+  border-bottom: 1px solid var(--kxe-line) !important;
+}
+
+html[data-theme="light"] #fullscreenServiceView .fullscreen-topbar {
+  background: rgba(255, 255, 255, 0.94) !important;
+  border-bottom: 1px solid rgba(48, 56, 59, 0.16) !important;
+}
+
+#fullscreenServiceView .fullscreen-back-btn {
+  background: var(--kxe-panel-2) !important;
+  border-color: var(--kxe-line) !important;
+  color: var(--kxe-ink) !important;
+}
+
+#fullscreenServiceView .fullscreen-body-container {
+  max-width: 1260px;
+  margin: 36px auto 0;
+  padding: 0 4vw 80px;
+}
+
+.kxe-svc-tag {
+  display: inline-block;
+  padding: 6px 16px;
+  border-radius: 999px;
+  background: rgba(249, 115, 22, 0.14);
+  border: 1px solid rgba(249, 115, 22, 0.45);
+  color: var(--kxe-orange);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.kxe-svc-title {
+  font-family: var(--serif, serif);
+  font-size: clamp(30px, 4.4vw, 50px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--kxe-ink);
+  margin: 0 0 16px;
+}
+
+html[data-theme="light"] .kxe-svc-title { color: #2b3235; }
+
+.kxe-svc-summary {
+  font-size: clamp(15.5px, 1.6vw, 18px);
+  line-height: 1.7;
+  color: var(--kxe-muted);
+  max-width: 980px;
+  margin: 0 0 26px;
+}
+
+html[data-theme="light"] .kxe-svc-summary { color: #4c565a; }
+
+.kxe-svc-metrics {
+  background: rgba(249, 115, 22, 0.1);
+  border-left: 4px solid var(--kxe-orange);
+  border-radius: 14px;
+  padding: 18px 24px;
+  margin-bottom: 42px;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--kxe-ink);
+}
+
+html[data-theme="light"] .kxe-svc-metrics {
+  background: rgba(249, 115, 22, 0.12);
+  color: #2b3235;
+}
+
+.kxe-svc-metrics strong { color: var(--kxe-orange); font-weight: 800; }
+
+.kxe-svc-h2 {
+  font-family: var(--sans, sans-serif);
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--kxe-ink);
+  margin: 0 0 18px;
+}
+
+html[data-theme="light"] .kxe-svc-h2 { color: #2b3235; }
+
+.kxe-svc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 18px;
+  margin-bottom: 46px;
+}
+
+.kxe-svc-stage {
+  background: var(--kxe-panel);
+  border: 1px solid var(--kxe-line);
+  border-radius: 16px;
+  padding: 22px;
+}
+
+html[data-theme="light"] .kxe-svc-stage {
+  background: #ffffff;
+  border-color: rgba(48, 56, 59, 0.14);
+}
+
+.kxe-svc-stage-no {
+  font-family: monospace;
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--kxe-orange);
+}
+
+.kxe-svc-stage-title {
+  font-family: var(--serif, serif);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--kxe-ink);
+  margin: 8px 0;
+  line-height: 1.3;
+}
+
+html[data-theme="light"] .kxe-svc-stage-title { color: #2b3235; }
+
+.kxe-svc-stage-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--kxe-muted);
+  margin: 0;
+}
+
+html[data-theme="light"] .kxe-svc-stage-desc { color: #4c565a; }
+
+.kxe-svc-deliverables {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+  margin-bottom: 46px;
+}
+
+.kxe-svc-deliverable {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.24);
+  border-radius: 12px;
+  padding: 12px 16px;
+  color: var(--kxe-ink);
+  font-size: 15px;
+}
+
+html[data-theme="light"] .kxe-svc-deliverable {
+  background: rgba(16, 185, 129, 0.1);
+  color: #2b3235;
+}
+
+.kxe-svc-deliverable span:first-child {
+  color: #10b981;
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.kxe-svc-cta {
+  background: var(--kxe-panel);
+  border: 1.5px solid var(--kxe-line);
+  border-radius: 20px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+html[data-theme="light"] .kxe-svc-cta {
+  background: #ffffff;
+  border-color: rgba(48, 56, 59, 0.14);
+}
+
+.kxe-svc-cta-label {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--kxe-orange);
+  margin-bottom: 6px;
+}
+
+.kxe-svc-cta-tools {
+  color: var(--kxe-ink);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+html[data-theme="light"] .kxe-svc-cta-tools { color: #2b3235; }
+
+/* ==========================================================================
+   16. EVERY BOX — SIDE GLOW, HIGHLIGHT AND LIFT ON HOVER
+   ========================================================================== */
+:is(
+  .real-work-card, .portfolio-item-card, .sorexa-service-card, .price-card,
+  .pricing-card, .review-card, .testimonial-card, .stat-card, .pipeline-step,
+  .sw-card, .tier-card, .metric-capsule, .perm-client-card, .kxe-vdetail-card,
+  .service-card, .faq-item, .doc-card, .book-card, .team-card, .skill-card,
+  .hero-stat, .work-video-card, .portfolio-item, .offer-card
+) {
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 260ms ease !important;
+}
+
+:is(
+  .real-work-card, .portfolio-item-card, .sorexa-service-card, .price-card,
+  .pricing-card, .review-card, .testimonial-card, .stat-card, .pipeline-step,
+  .sw-card, .tier-card, .metric-capsule, .perm-client-card, .kxe-vdetail-card,
+  .service-card, .faq-item, .doc-card, .book-card, .team-card, .skill-card,
+  .hero-stat, .work-video-card, .portfolio-item, .offer-card
+):hover {
+  transform: translateY(-7px) scale(1.012) !important;
+  border-color: rgba(249, 115, 22, 0.55) !important;
+  box-shadow:
+    0 22px 46px rgba(0, 0, 0, 0.42),
+    -18px 6px 46px -18px rgba(249, 115, 22, 0.55),
+    18px 6px 46px -18px rgba(249, 115, 22, 0.55),
+    0 0 0 1px rgba(249, 115, 22, 0.32) !important;
+  position: relative;
+  z-index: 5;
+}
+
+html[data-theme="light"] :is(
+  .real-work-card, .portfolio-item-card, .sorexa-service-card, .price-card,
+  .pricing-card, .review-card, .testimonial-card, .stat-card, .pipeline-step,
+  .sw-card, .tier-card, .metric-capsule, .perm-client-card, .kxe-vdetail-card,
+  .service-card, .faq-item, .doc-card, .book-card, .team-card, .skill-card,
+  .hero-stat, .work-video-card, .portfolio-item, .offer-card
+):hover {
+  box-shadow:
+    0 18px 38px rgba(48, 56, 59, 0.18),
+    -18px 6px 42px -18px rgba(249, 115, 22, 0.5),
+    18px 6px 42px -18px rgba(249, 115, 22, 0.5),
+    0 0 0 1px rgba(249, 115, 22, 0.28) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(.real-work-card, .portfolio-item-card, .sorexa-service-card, .stat-card):hover {
+    transform: none !important;
+  }
+}

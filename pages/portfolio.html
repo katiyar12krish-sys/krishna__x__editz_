@@ -1,9 +1,10 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <script>try{var t=localStorage.getItem("kxe-theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
+<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="theme-color" content="#14100C">
+  <meta name="theme-color" content="#30383b">
   <meta name="description" content="KRISHNA X EDITZ &mdash; Official Curated Portfolio. 4K Cinematic Films, Commercial Enterprise Ads, Viral Social Reels, and Hollywood DaVinci Color Grading by Krishna Katiyar.">
   <title>Curated Portfolio &mdash; KRISHNA X EDITZ</title>
 
@@ -11,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/studio-interactive.css">
+  <link rel="stylesheet" href="../assets/studio-interactive.css?v=20261211a">
 
   <style>
     :root {
@@ -571,8 +572,10 @@
     }
 
   </style>
+  <link rel="stylesheet" href="../assets/pro-studio.css">
+  <link rel="stylesheet" href="../assets/kxe-theme.css?v=20261210g">
 </head>
-<body>
+<body class="kxe-portfolio-page">
 
   <!-- Ambient Luxury Glow -->
   <div class="portfolio-ambient-glow" aria-hidden="true"></div>
@@ -674,21 +677,96 @@
 
         <!-- STICKY FILTER NAVIGATION -->
         <div class="portfolio-filters-wrap">
-          <button type="button" class="filter-btn active" onclick="filterPortfolio('all', this)">All Curation (16)</button>
-          <button type="button" class="filter-btn" onclick="filterPortfolio('commercial', this)">Commercial &amp; Enterprise (3)</button>
+          <button type="button" class="filter-btn active" onclick="filterPortfolio('all', this)">All Curation (17)</button>
+          <button type="button" class="filter-btn" onclick="filterPortfolio('commercial', this)">Commercial &amp; Enterprise (6)</button>
           <button type="button" class="filter-btn" onclick="filterPortfolio('cinematic', this)">4K Cinema &amp; Film (5)</button>
           <button type="button" class="filter-btn" onclick="filterPortfolio('viral', this)">Viral Reels &amp; Pacing (5)</button>
-          <button type="button" class="filter-btn" onclick="filterPortfolio('cultural', this)">Cultural &amp; Doc (3)</button>
+          <button type="button" class="filter-btn" onclick="filterPortfolio('cultural', this)">Cultural &amp; Doc (2)</button>
         </div>
 
         <!-- ========================================================
              CURATED PORTFOLIO CARDS GRID
              ======================================================== -->
         <div class="portfolio-gallery-grid" id="portfolioGalleryGrid">
+        <!-- 0A. SOREXA INDIA AD (BEST AD EDIT) -->
+        <div class="portfolio-item-card" data-category="commercial featured" onclick="openTheaterVideo('Sorexa Technologies &mdash; India Campaign (4K)', 'Official India commercial campaign for Sorexa Technologies, premium product storytelling, crisp 3D motion graphics, and high-conversion brand pacing &mdash; the best Sorexa ad edit till date.', '/assets/work_sorexa_india_1080p.mp4', 'Commercial &bull; Enterprise 4K', '&#9889; SOREXA INDIA &#9889;')">
+          <div class="portfolio-item-thumb">
+            <video src="/assets/work_sorexa_india_1080p.mp4" poster="/assets/thumb_work_sorexa_india.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <div class="portfolio-item-badge">4K India Ad</div>
+            <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
+          </div>
+          <div class="portfolio-item-body">
+            <div>
+              <div class="portfolio-item-meta">Enterprise &bull; Sorexa Tech India</div>
+              <h3 class="portfolio-item-title">Sorexa Technologies &mdash; India Campaign (4K)</h3>
+              <p class="portfolio-item-desc">Official India commercial campaign for Sorexa Technologies with premium product storytelling, crisp 3D motion graphics, and high-conversion brand pacing.</p>
+              <div class="portfolio-item-tags">
+                <span class="portfolio-tag">India Campaign</span>
+                <span class="portfolio-tag">4K Vertical</span>
+                <span class="portfolio-tag">3D Motion Graphics</span>
+              </div>
+            </div>
+            <div class="portfolio-item-footer">
+              <span class="portfolio-author-tag">&#10003; Krishna Master Edit</span>
+              <span class="portfolio-action-link">Open Theater &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 0B. BADMASHI VOL. 2 (HARD GANG ATTITUDE) -->
+        <div class="portfolio-item-card" data-category="viral reels featured" onclick="openTheaterVideo('Badmashi Attitude &mdash; Hard Gang Street Edit (Vol. 2)', 'Hard-hitting gang attitude edit with dark film contrast, heavy bass drops, sharp cut-to-beat pacing, and bold badmashi typography.', '/assets/work_badmashi_vol2_1080p.mp4', 'Viral &bull; Street Attitude', '&#128128; BADMASHI VOL. 2 &#128128;')">
+          <div class="portfolio-item-thumb">
+            <video src="/assets/work_badmashi_vol2_1080p.mp4" poster="/assets/thumb_work_badmashi_vol2.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <div class="portfolio-item-badge">Gang Attitude</div>
+            <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
+          </div>
+          <div class="portfolio-item-body">
+            <div>
+              <div class="portfolio-item-meta">Viral &bull; Krishna</div>
+              <h3 class="portfolio-item-title">Badmashi Attitude &mdash; Hard Gang Street Edit</h3>
+              <p class="portfolio-item-desc">Hard-hitting gang attitude edit with dark film contrast, heavy bass drops, sharp cut-to-beat pacing, and bold badmashi typography.</p>
+              <div class="portfolio-item-tags">
+                <span class="portfolio-tag">Street Attitude</span>
+                <span class="portfolio-tag">Heavy Bass</span>
+                <span class="portfolio-tag">9:16 4K</span>
+              </div>
+            </div>
+            <div class="portfolio-item-footer">
+              <span class="portfolio-author-tag">&#10003; Krishna Master Edit</span>
+              <span class="portfolio-action-link">Open Theater &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 0C. ALFAZ x ISHQ SUFIYANA (DEBOLINA DAS) -->
+        <div class="portfolio-item-card" data-category="viral reels featured" onclick="openTheaterVideo('Alfaz &times; Ishq Sufiyana &mdash; Debolina Das Cinematic Edit', 'Soulful romantic edit on Alfaz x Ishq Sufiyana. Soft film grading, smooth slow-motion, poetic framing, and clean emotional pacing.', '/assets/work_alfaz_ishq_sufiyana_1080p.mp4', 'Viral &bull; Romantic Aesthetic', '&#10024; ALFAZ &times; ISHQ SUFIYANA &#10024;')">
+          <div class="portfolio-item-thumb">
+            <video src="/assets/work_alfaz_ishq_sufiyana_1080p.mp4" poster="/assets/thumb_work_alfaz_ishq_sufiyana.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <div class="portfolio-item-badge">Romantic Edit</div>
+            <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
+          </div>
+          <div class="portfolio-item-body">
+            <div>
+              <div class="portfolio-item-meta">Music &bull; Debolina Das</div>
+              <h3 class="portfolio-item-title">Alfaz &times; Ishq Sufiyana &mdash; Cinematic Edit</h3>
+              <p class="portfolio-item-desc">Soulful romantic edit on Alfaz x Ishq Sufiyana with soft film grading, smooth slow-motion, poetic framing, and clean emotional pacing.</p>
+              <div class="portfolio-item-tags">
+                <span class="portfolio-tag">Romantic Aesthetic</span>
+                <span class="portfolio-tag">Slow Motion</span>
+                <span class="portfolio-tag">Artist Showcase</span>
+              </div>
+            </div>
+            <div class="portfolio-item-footer">
+              <span class="portfolio-author-tag">&#10003; Krishna Master Edit</span>
+              <span class="portfolio-action-link">Open Theater &rarr;</span>
+            </div>
+          </div>
+        </div>
+
         <!-- 1A. SOREXA MALAYSIA AD -->
         <div class="portfolio-item-card" data-category="commercial featured" onclick="openTheaterVideo('Sorexa Technologies &mdash; Malaysia Campaign (4K)', 'Official commercial campaign for Sorexa Technologies Malaysia, high-converting international brand showcase, custom software & digital solutions.', '/assets/work_sorexa_malaysia.mp4', 'Commercial &bull; Enterprise 4K', '&#9889; SOREXA MALAYSIA &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_sorexa_malaysia.mp4" poster="/assets/thumb_work_sorexa_malaysia.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_sorexa_malaysia.mp4" poster="/assets/thumb_work_sorexa_malaysia.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">4K Commercial</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -713,7 +791,7 @@
         <!-- 1. SOREXA SOUTH AFRICA AD -->
         <div class="portfolio-item-card" data-category="commercial featured" onclick="openTheaterVideo('Sorexa Technologies &mdash; South Africa Campaign (4K)', 'Official enterprise software commercial for Sorexa Technologies South Africa, high-conversion visual storytelling, CRM logistics, POS billing, and 3D motion graphics.', '/assets/work_sorexa_south_africa.mp4', 'Commercial &bull; Enterprise 4K', '&#9889; SOREXA FLAGSHIP &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_sorexa_south_africa.mp4" poster="/assets/thumb_work_sorexa_south_africa.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_sorexa_south_africa.mp4" poster="/assets/thumb_work_sorexa_south_africa.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">4K Commercial</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -738,7 +816,7 @@
         <!-- 1B. SOREXA NIGERIA AD -->
         <div class="portfolio-item-card" data-category="commercial featured" onclick="openTheaterVideo('Sorexa Technologies &mdash; Nigeria Campaign (4K)', 'Official commercial campaign for Sorexa Technologies Nigeria, delivering high-conversion visual storytelling, fintech systems, POS billing, and dynamic 3D motion graphics.', '/assets/work_sorexa_nigeria.mp4', 'Commercial &bull; Enterprise 4K', '&#9889; SOREXA NIGERIA AD &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_sorexa_nigeria.mp4" poster="/assets/thumb_work_sorexa_nigeria.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_sorexa_nigeria.mp4" poster="/assets/thumb_work_sorexa_nigeria.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">4K Commercial</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -763,7 +841,7 @@
         <!-- 2. AMERICAN DREAM / DEBOLINA DAS -->
         <div class="portfolio-item-card" data-category="viral reels" onclick="openTheaterVideo('American Dream / Unamerican Girls &mdash; Ultra-Clean Dynamic Velocity Edit', 'Dynamic fashion and dance visual narrative crafted with clean velocity curves, motion blur sync, and modern color grade.', '/assets/work_unamerican_girls_1080p.mp4', 'Fashion &bull; Dynamic Velocity', '&#9889; ARTIST SHOWCASE &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_unamerican_girls_1080p.mp4" poster="/assets/thumb_work_unamerican_girls.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_unamerican_girls_1080p.mp4" poster="/assets/thumb_work_unamerican_girls.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">Artist Showcase</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -788,7 +866,7 @@
         <!-- 3. NAZAR-E-KHAAS -->
         <div class="portfolio-item-card" data-category="cinematic" onclick="openTheaterVideo('Nazar-e-Khaas &mdash; 4K Poetic Cinematography', 'Soulful poetic storytelling with authentic 35mm Kodak 2383 film look, skin-tone preservation, and delicate slow-motion pacing.', '/assets/work_nazar_cinematic_1080p.mp4', 'Poetic &bull; 4K Cinema', '&#9889; 4K COLOR GRADE &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_nazar_cinematic_1080p.mp4" poster="/assets/thumb_work_nazar_cinematic.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_nazar_cinematic_1080p.mp4" poster="/assets/thumb_work_nazar_cinematic.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">4K Cinema</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -813,7 +891,7 @@
         <!-- 4. GRIND WITH ME -->
         <div class="portfolio-item-card" data-category="viral reels" onclick="openTheaterVideo('Grind With Me &mdash; Viral Aesthetic Motion Blur', 'High-retention reel edit with directional motion blur, velocity curve speed-ramping, and bass impact sound design.', '/assets/work_grind_viral_1080p.mp4', 'Viral &bull; 80%+ Retention', '&#9889; RETENTION VIRAL &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_grind_viral_1080p.mp4" poster="/assets/thumb_work_grind_viral.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_grind_viral_1080p.mp4" poster="/assets/thumb_work_grind_viral.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">Viral Reel</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -838,7 +916,7 @@
         <!-- 5. APEX CORPORATE BRAND -->
         <div class="portfolio-item-card" data-category="commercial" onclick="openTheaterVideo('Apex Corporate &mdash; Brand Showcase', 'Executive corporate presentation with smooth kinetic typography, polished corporate pacing, and clean audio mastering.', '/assets/work_company_1080p.mp4', 'Corporate &bull; Commercial', '&#9889; CORPORATE GRADE &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_company_1080p.mp4" poster="/assets/thumb_work_company.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_company_1080p.mp4" poster="/assets/thumb_work_company.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">Corporate</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -863,7 +941,7 @@
         <!-- 6. LONG VIDEO MASTER (45s SAMPLE) -->
         <div class="portfolio-item-card" data-category="commercial documentary" onclick="openTheaterVideo('Long Video Master &mdash; Narrative Pacing (45s Sample)', 'Sample edit demonstrating long-form video editing pacing, documentary B-roll transitions, voiceover EQ, and thematic music shifts.', '/assets/work_long_sample_1080p.mp4', 'Long-Form &bull; Documentary', '&#9889; LONG-FORM SAMPLE &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_long_sample_1080p.mp4" poster="/assets/thumb_work_long_sample.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_long_sample_1080p.mp4" poster="/assets/thumb_work_long_sample.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">Long-Form Master</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -888,7 +966,7 @@
         <!-- 7. KHAMOSHIYAN -->
         <div class="portfolio-item-card" data-category="viral reels" onclick="openTheaterVideo('Khamoshiyan &mdash; High-Octane Beat Sync', 'Soulful musical storytelling combined with modern speed-ramping, atmospheric film color grade, and sound transitions.', '/assets/work_khamoshi_1080p.mp4', 'Musical &bull; Beat Sync', '&#9889; BEAT SYNC REEL &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_khamoshi_1080p.mp4" poster="/assets/thumb_work_khamoshi.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_khamoshi_1080p.mp4" poster="/assets/thumb_work_khamoshi.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">Beat Sync</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -913,7 +991,7 @@
         <!-- 8. SAHIBA -->
         <div class="portfolio-item-card" data-category="cinematic" onclick="openTheaterVideo('Sahiba &mdash; Cinematic Narrative Film', 'Poetic short film edit highlighting emotive storytelling, soft film highlights, clean color science, and ambient sound design.', '/assets/work_sahiba_1080p.mp4', 'Narrative &bull; Film Grade', '&#9889; NARRATIVE FILM &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_sahiba_1080p.mp4" poster="/assets/thumb_work_sahiba.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_sahiba_1080p.mp4" poster="/assets/thumb_work_sahiba.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">Narrative Film</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -938,7 +1016,7 @@
         <!-- 9. BALMIKI JAYANTI -->
         <div class="portfolio-item-card" data-category="cultural" onclick="openTheaterVideo('Balmiki Jayanti &mdash; Divine Shobha Yatra', 'Grand spiritual celebration edit featuring energetic crowd pacing, vibrant festive color contrast, and thunderous devotional audio foley.', '/assets/work_balmiki_jayanti.mp4', 'Festival &bull; Devotional Pacing', '&#9889; FESTIVAL MASTER &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_balmiki_jayanti.mp4" poster="/assets/thumb_work_balmiki_jayanti.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_balmiki_jayanti.mp4" poster="/assets/thumb_work_balmiki_jayanti.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">Festival Shobha Yatra</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -963,7 +1041,7 @@
         <!-- 10. RAANJHANAA -->
         <div class="portfolio-item-card" data-category="cinematic" onclick="openTheaterVideo('Raanjhanaa &mdash; 4K Melodic Film Master', 'Soulful melodic storytelling with Hollywood teal-and-orange grading, buttery 60FPS slow-motion, and emotional pacing.', '/assets/work_ranjhana_1080p.mp4', 'Melodic &bull; 4K Cinema', '&#9889; MELODIC 4K &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_ranjhana_1080p.mp4" poster="/assets/thumb_work_ranjhana.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_ranjhana_1080p.mp4" poster="/assets/thumb_work_ranjhana.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">4K Melodic</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -988,7 +1066,7 @@
         <!-- 11. BHIMTAL LAKE ODYSSEY -->
         <div class="portfolio-item-card" data-category="cinematic travel" onclick="openTheaterVideo('Bhimtal Lake Odyssey &mdash; 4K UHD Film', 'High-altitude Himalayan water reflections, emerald-and-gold color grading, and ambient nature sound immersion.', '/assets/work_bhimtal_1080p.mp4', 'Travel &bull; 4K Nature', '&#9889; 4K TRAVEL FILM &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_bhimtal_1080p.mp4" poster="/assets/thumb_work_bhimtal.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_bhimtal_1080p.mp4" poster="/assets/thumb_work_bhimtal.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">4K Travel</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -1013,7 +1091,7 @@
         <!-- 12. KALYANI NATURE SYMPHONY -->
         <div class="portfolio-item-card" data-category="cinematic travel" onclick="openTheaterVideo('Kalyani Nature Symphony &mdash; Mountain Waterfalls', 'Crisp rushing waterfall sequences edited to rhythmic nature pulses with deep forest green color enhancement.', '/assets/work_kalyani_1080p.mp4', 'Nature &bull; Waterfall Audio', '&#9889; NATURE SYMPHONY &#9889;')">
           <div class="portfolio-item-thumb">
-            <video src="/assets/work_kalyani_1080p.mp4" poster="/assets/thumb_work_kalyani.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_kalyani_1080p.mp4" poster="/assets/thumb_work_kalyani.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div class="portfolio-item-badge">Nature Symphony</div>
             <div class="portfolio-play-overlay"><div class="portfolio-play-btn">&#9654;</div></div>
           </div>
@@ -1078,8 +1156,7 @@
         </div>
 
         <!-- ========================================================
-             <!-- ========================================================
-      SECTION 6: ABOUT THE FOUNDER & CHIEF ARCHITECT
+             SECTION 6: ABOUT THE FOUNDER & CHIEF ARCHITECT
       ======================================================== -->
       <div style="margin: 80px 0; background: linear-gradient(145deg, rgba(28,21,14,0.95), rgba(18,13,8,0.98)); border: 1.5px solid rgba(212,175,55,0.4); border-radius: 28px; padding: clamp(24px, 4vw, 48px); box-shadow: 0 25px 70px rgba(0,0,0,0.85), 0 0 40px rgba(245,158,11,0.15);">
         
@@ -1153,7 +1230,8 @@
 
       </div>
 
-      CONVERSION CALL TO ACTION
+      <!-- ========================================================
+           CONVERSION CALL TO ACTION
              ======================================================== -->
         <div class="portfolio-cta-section">
           <h2 class="portfolio-cta-title">Ready to Transform Your Raw Footage into Cinema?</h2>
@@ -1186,6 +1264,7 @@
   </aside>
 
   <!-- Interactive Scripts -->
+  <script src="../assets/kxe-video-details.js"></script>
   <script src="../assets/studio-interactive.js"></script>
 
   <script>
@@ -1210,5 +1289,7 @@
       if (window.refreshScrollReveals) window.refreshScrollReveals();
     }
   </script>
+  <script src="../assets/pro-studio.js" defer></script>
+  <script src="../assets/kxe-theme.js"></script>
 </body>
 </html>

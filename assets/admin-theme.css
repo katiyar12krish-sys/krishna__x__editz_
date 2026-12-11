@@ -1,0 +1,444 @@
+/* ==========================================================================
+   KRISHNA X EDITZ — ADMIN THEME ("BURNT EDIT")
+   Loaded after admin.html's inline styles. Retints the command centre to the
+   site palette: deep charcoal, ivory type, vibrant burnt orange accents.
+   No markup, no behaviour, no data is changed.
+   ========================================================================== */
+
+html body {
+  --ink: #2f373a;
+  --ink-card: #3a4347;
+  --ink-surface: #434e52;
+  --gold: #f97316;
+  --gold-bright: #ffd9c7;
+  --gold-foil: #f9b08a;
+  --emerald: #f97316;
+  --emerald-glow: rgba(249, 115, 22, 0.35);
+  --crimson: #e8563f;
+  --violet: #d98a80;
+  --cyan: #9aa6a9;
+  --text: #f3f0e8;
+  --muted: #a8b0ae;
+  --serif: "Playfair Display", "Iowan Old Style", Georgia, serif;
+  --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --display: "Playfair Display", "Iowan Old Style", Georgia, serif;
+
+  background: #2f373a !important;
+  color: var(--text) !important;
+  font-family: var(--sans) !important;
+}
+
+html body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 3px;
+  background: linear-gradient(90deg, #f97316, #f2c4bd);
+  z-index: 60;
+  pointer-events: none;
+}
+
+/* header */
+.admin-nav {
+  background: rgba(47, 55, 58, 0.94) !important;
+  border-bottom: 1px solid rgba(243, 240, 232, 0.12) !important;
+}
+
+.brand,
+.brand * {
+  font-family: var(--serif) !important;
+}
+
+.brand-mark,
+.brand-logo {
+  border-radius: 10px !important;
+  background: #f97316 !important;
+  color: #fff !important;
+}
+
+.admin-pill {
+  background: rgba(249, 115, 22, 0.16) !important;
+  border: 1px solid rgba(249, 115, 22, 0.55) !important;
+  color: #ffd9c7 !important;
+  border-radius: 999px !important;
+  letter-spacing: 0.14em !important;
+}
+
+/* surfaces */
+.dashboard-card,
+.stat-box,
+.brief-modal,
+[style*="border-radius: 18px"],
+[style*="border-radius: 20px"] {
+  border-radius: 18px !important;
+}
+
+.dashboard-card,
+.stat-box {
+  background: #3a4347 !important;
+  border: 1px solid rgba(243, 240, 232, 0.1) !important;
+  box-shadow: none !important;
+}
+
+.stat-box {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.stat-box::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 46px !important;
+  height: 3px !important;
+  background: #f97316 !important;
+}
+
+.stat-box:hover::before {
+  width: 100% !important;
+  transition: width 0.4s ease !important;
+}
+
+.stat-box-title {
+  color: #a8b0ae !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  font-size: 10px !important;
+}
+
+.stat-box-num {
+  font-family: var(--serif) !important;
+  color: #f3f0e8 !important;
+  letter-spacing: -0.02em !important;
+}
+
+.stat-box-sub {
+  color: #8d9795 !important;
+}
+
+.card-header {
+  border-bottom: 1px solid rgba(243, 240, 232, 0.1) !important;
+}
+
+.card-header h2,
+.card-header h3 {
+  font-family: var(--serif) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+  color: #f3f0e8 !important;
+}
+
+/* controls */
+.btn-sync,
+.tab-btn,
+.filter-select,
+.status-select,
+.search-input {
+  border-radius: 999px !important;
+  font-family: var(--sans) !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.06em !important;
+  background: rgba(243, 240, 232, 0.06) !important;
+  border: 1px solid rgba(243, 240, 232, 0.16) !important;
+  color: #e7e3d8 !important;
+  transition: background 0.25s ease, color 0.25s ease, border-color 0.25s ease !important;
+}
+
+.tab-btn.active,
+.btn-sync:hover {
+  background: #f97316 !important;
+  border-color: #f97316 !important;
+  color: #fff !important;
+}
+
+.search-input,
+.filter-select,
+.status-select {
+  border-radius: 12px !important;
+  padding: 8px 12px !important;
+}
+
+.search-input:focus,
+.filter-select:focus,
+.status-select:focus {
+  border-color: #f97316 !important;
+  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.18) !important;
+  outline: none !important;
+}
+
+/* tables */
+table thead th {
+  color: #a8b0ae !important;
+  font-size: 10px !important;
+  letter-spacing: 0.16em !important;
+  text-transform: uppercase !important;
+  border-bottom: 1px solid rgba(243, 240, 232, 0.12) !important;
+}
+
+table tbody tr {
+  border-bottom: 1px solid rgba(243, 240, 232, 0.07) !important;
+  transition: background 0.22s ease !important;
+}
+
+table tbody tr:hover {
+  background: rgba(249, 115, 22, 0.07) !important;
+}
+
+table tbody td {
+  color: #dfdbd0 !important;
+}
+
+.client-name {
+  font-family: var(--serif) !important;
+  color: #f3f0e8 !important;
+}
+
+.client-email {
+  color: #93a09d !important;
+}
+
+.package-tag {
+  background: rgba(249, 115, 22, 0.16) !important;
+  border: 1px solid rgba(249, 115, 22, 0.4) !important;
+  color: #ffc3a8 !important;
+  border-radius: 999px !important;
+}
+
+.btn-view-brief,
+.btn-live-site,
+.btn-wa-chat {
+  border-radius: 999px !important;
+  border: 1px solid rgba(243, 240, 232, 0.2) !important;
+  color: #e7e3d8 !important;
+  background: transparent !important;
+  transition: all 0.25s ease !important;
+}
+
+.btn-view-brief:hover,
+.btn-live-site:hover,
+.btn-wa-chat:hover {
+  background: #f97316 !important;
+  border-color: #f97316 !important;
+  color: #fff !important;
+}
+
+.btn-delete {
+  border-radius: 999px !important;
+  color: #f0a091 !important;
+  border: 1px solid rgba(232, 86, 63, 0.4) !important;
+  background: transparent !important;
+}
+
+.btn-delete:hover {
+  background: #e8563f !important;
+  color: #fff !important;
+}
+
+.empty-state {
+  color: #8d9795 !important;
+}
+
+/* keep inline status colours readable on the charcoal surface */
+html body [style*="#22C55E"],
+html body [style*="#4ADE80"] {
+  color: #7ddc9c !important;
+}
+
+html body [style*="#FBBF24"],
+html body [style*="#FFD700"],
+html body [style*="#f59e0b"],
+html body [style*="#F59E0B"] {
+  color: #ffc3a8 !important;
+}
+
+/* login gate card */
+#adminLockscreenOverlay {
+  background: rgba(47, 55, 58, 0.97) !important;
+}
+
+#adminLockscreenOverlay > div {
+  background: #3a4347 !important;
+  border: 1px solid rgba(249, 115, 22, 0.4) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 30px 80px -40px rgba(0, 0, 0, 0.9) !important;
+}
+
+#adminLockscreenOverlay h2 {
+  font-family: var(--serif) !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+  color: #f3f0e8 !important;
+}
+
+#adminLockscreenOverlay input {
+  background: #2f373a !important;
+  border: 1px solid rgba(249, 115, 22, 0.5) !important;
+  border-radius: 12px !important;
+  color: #ffd9c7 !important;
+}
+
+#adminLockscreenOverlay button {
+  background: #f97316 !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  font-family: var(--sans) !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.14em !important;
+  box-shadow: none !important;
+}
+
+#adminLockscreenOverlay button:hover {
+  background: #e2621b !important;
+}
+
+html {
+  overflow-x: hidden !important;
+}
+
+html body {
+  overflow-x: hidden !important;
+}
+
+#adminGate > div {
+  background: #3a4347 !important;
+  border: 1px solid rgba(249, 115, 22, 0.4) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 30px 70px -34px rgba(0, 0, 0, 0.9) !important;
+}
+
+html body input,
+html body select {
+  font-family: var(--sans) !important;
+}
+
+html ::selection {
+  background: #f97316 !important;
+  color: #fff !important;
+}
+
+/* ==========================================================================
+   LIGHT MODE — same admin, white surfaces
+   ========================================================================== */
+html[data-theme="light"] body {
+  --ink: #ffffff;
+  --ink-card: #ffffff;
+  --ink-surface: #f6f2e9;
+  --text: #30383b;
+  --muted: #5b6468;
+  --cyan: #5b6468;
+  --violet: #b04a55;
+  --gold-bright: #a8390a;
+  --gold-foil: #8a3a10;
+  --emerald-glow: rgba(249, 115, 22, 0.18);
+
+  background: #ffffff !important;
+  color: #30383b !important;
+}
+
+html[data-theme="light"] .admin-nav {
+  background: rgba(255, 255, 255, 0.96) !important;
+  border-bottom: 1px solid #e6e0d3 !important;
+}
+
+html[data-theme="light"] .dashboard-card,
+html[data-theme="light"] .stat-box {
+  background: #ffffff !important;
+  border: 1px solid #e6e0d3 !important;
+}
+
+html[data-theme="light"] .stat-box-num,
+html[data-theme="light"] .card-header h2,
+html[data-theme="light"] .card-header h3 {
+  color: #30383b !important;
+}
+
+html[data-theme="light"] .stat-box-title {
+  color: #6b7478 !important;
+}
+
+/* inline dark panels written in admin.html stay grey on the dark theme and
+   turn white in the light theme */
+html[data-theme="light"] [style*="#18130d"],
+html[data-theme="light"] [style*="#0d0a07"],
+html[data-theme="light"] [style*="#232a2d"],
+html[data-theme="light"] [style*="#2b3337"],
+html[data-theme="light"] [style*="#333c40"],
+html[data-theme="light"] [style*="rgba(22, 17, 12"],
+html[data-theme="light"] [style*="rgba(18, 14, 10"],
+html[data-theme="light"] [style*="rgba(28, 22, 16"],
+html[data-theme="light"] [style*="rgba(14, 18, 27"],
+html[data-theme="light"] [style*="rgba(35, 42, 45"],
+html[data-theme="light"] [style*="rgba(47, 55, 58"],
+html[data-theme="light"] [style*="rgba(43, 51, 55"],
+html[data-theme="light"] [style*="rgba(67, 78, 82"] {
+  background: #ffffff !important;
+  border-color: #e6e0d3 !important;
+}
+
+html[data-theme="light"] table th {
+  color: #5b6468 !important;
+  border-bottom-color: #e6e0d3 !important;
+}
+
+html[data-theme="light"] table td {
+  color: #30383b !important;
+  border-bottom-color: #efe9dd !important;
+}
+
+html[data-theme="light"] input,
+html[data-theme="light"] select,
+html[data-theme="light"] textarea {
+  background: #f6f2e9 !important;
+  color: #30383b !important;
+  border-color: #e0d9ca !important;
+}
+
+html[data-theme="light"] #adminGate > div {
+  background: #ffffff !important;
+  border: 1px solid #e6e0d3 !important;
+}
+
+html[data-theme="light"] .kxe-theme-toggle {
+  border-color: rgba(48, 56, 59, 0.25) !important;
+  color: #30383b !important;
+}
+
+/* lock screen in light mode */
+html[data-theme="light"] #adminLockscreenOverlay {
+  background: rgba(255, 255, 255, 0.97) !important;
+}
+
+html[data-theme="light"] #adminLockscreenOverlay > div {
+  background: #ffffff !important;
+  border: 1px solid #e6e0d3 !important;
+  box-shadow: 0 24px 60px -30px rgba(48, 56, 59, 0.35) !important;
+}
+
+html[data-theme="light"] #adminLockscreenOverlay h2 {
+  color: #30383b !important;
+}
+
+html[data-theme="light"] #adminLockscreenOverlay p {
+  color: #5b6468 !important;
+}
+
+html[data-theme="light"] #adminPagePinInput {
+  background: #f6f2e9 !important;
+  color: #30383b !important;
+  border-color: #e0d9ca !important;
+}
+
+html[data-theme="light"] .btn-sync,
+html[data-theme="light"] .btn-live-site {
+  color: #30383b !important;
+  background: #f6f2e9 !important;
+  border-color: #e0d9ca !important;
+}
+
+html[data-theme="light"] .btn-sync:hover,
+html[data-theme="light"] .btn-live-site:hover {
+  background: #f97316 !important;
+  border-color: #f97316 !important;
+  color: #ffffff !important;
+}

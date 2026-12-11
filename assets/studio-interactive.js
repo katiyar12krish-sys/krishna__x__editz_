@@ -213,16 +213,16 @@
     }
 
     const phasesHtml = data.pipeline.map(p => `
-      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.1);border-radius:16px;padding:22px;">
-        <div style="font-family:monospace;font-size:13px;font-weight:900;color:${data.color};letter-spacing:0.14em;text-transform:uppercase;">STAGE ${p.phase}</div>
-        <div style="font-family:var(--serif, serif);font-size:22px;font-weight:700;color:#FFF;margin:8px 0;">${p.title}</div>
-        <p style="color:var(--muted,#cfc3ac);font-size:15.5px;line-height:1.65;margin:0;">${p.desc}</p>
+      <div class="kxe-svc-stage">
+        <div class="kxe-svc-stage-no">STAGE ${p.phase}</div>
+        <div class="kxe-svc-stage-title">${p.title}</div>
+        <p class="kxe-svc-stage-desc">${p.desc}</p>
       </div>
     `).join('');
 
     const deliverablesHtml = data.deliverables.map(d => `
-      <div style="display:flex;align-items:center;gap:12px;background:rgba(16,185,129,0.07);border:1px solid rgba(16,185,129,0.22);border-radius:12px;padding:12px 16px;color:#FFF;font-size:16px;">
-        <span style="color:#10B981;font-weight:900;font-size:16px;">✓</span>
+      <div class="kxe-svc-deliverable">
+        <span>✓</span>
         <span>${d}</span>
       </div>
     `).join('');
@@ -250,42 +250,32 @@
       </div>
 
       <div class="fullscreen-body-container">
-        <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
-          <span style="display:inline-block;padding:5px 14px;border-radius:999px;background:rgba(255,255,255,0.08);border:1px solid ${data.color};color:${data.color};font-size:13px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;">
-            ${data.vol} • ${data.tag}
-          </span>
+        <div class="kxe-svc-hero">
+          <span class="kxe-svc-tag">${data.vol} • ${data.tag}</span>
+
+          <h1 class="kxe-svc-title">${data.title}</h1>
+
+          <p class="kxe-svc-summary">${data.summary}</p>
+
+          <div class="kxe-svc-metrics">
+            ⚡ Strategic Performance Benchmark: <strong>${data.metrics}</strong>
+          </div>
         </div>
 
-        <h1 style="font-family:var(--serif, serif);font-size:clamp(32px, 5vw, 54px);color:#FFF;margin:0 0 16px 0;line-height:1.15;">
-          ${data.title}
-        </h1>
-
-        <p style="color:var(--muted,#cfc3ac);font-size:clamp(16px, 1.8vw, 19px);line-height:1.7;max-width:980px;margin-bottom:30px;">
-          ${data.summary}
-        </p>
-
-        <div style="background:rgba(255,255,255,0.04);border-radius:14px;padding:18px 24px;margin-bottom:48px;border-left:4px solid ${data.color};font-size:16.5px;font-weight:700;color:#FFF;">
-          ⚡ Strategic Performance Benchmark: <span style="color:${data.color}">${data.metrics}</span>
-        </div>
-
-        <h2 style="font-family:var(--sans,sans-serif);font-size:16px;font-weight:900;letter-spacing:0.18em;text-transform:uppercase;color:#FFF;margin:0 0 20px 0;">
-          5-Stage End-to-End Production Pipeline
-        </h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:20px;margin-bottom:48px;">
+        <h2 class="kxe-svc-h2">5-Stage End-to-End Production Pipeline</h2>
+        <div class="kxe-svc-grid">
           ${phasesHtml}
         </div>
 
-        <h2 style="font-family:var(--sans,sans-serif);font-size:16px;font-weight:900;letter-spacing:0.18em;text-transform:uppercase;color:#FFF;margin:0 0 20px 0;">
-          Everything Included In Your Delivery
-        </h2>
-        <div style="display:grid;grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));gap:14px;margin-bottom:48px;">
+        <h2 class="kxe-svc-h2">Everything Included In Your Delivery</h2>
+        <div class="kxe-svc-deliverables">
           ${deliverablesHtml}
         </div>
 
-        <div style="background:linear-gradient(145deg, rgba(28,21,14,0.95), rgba(18,13,8,0.98));border:1.5px solid rgba(212,175,55,0.3);border-radius:20px;padding:36px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;">
+        <div class="kxe-svc-cta">
           <div>
-            <div style="font-size:11px;font-weight:800;letter-spacing:0.16em;text-transform:uppercase;color:#F59E0B;margin-bottom:6px;">Certified Studio Arsenal</div>
-            <div style="color:#FFF;font-size:17px;font-weight:700;">${data.toolkit}</div>
+            <div class="kxe-svc-cta-label">Certified Studio Arsenal</div>
+            <div class="kxe-svc-cta-tools">${data.toolkit}</div>
           </div>
           <div style="display:flex;gap:14px;flex-wrap:wrap;">
             <a href="https://wa.me/918449495147" target="_blank" style="padding:14px 28px;border-radius:999px;background:#25D366;color:#FFF;text-decoration:none;font-weight:900;font-size:13px;letter-spacing:0.1em;text-transform:uppercase;">
@@ -355,6 +345,8 @@
         <p style="color:var(--muted);font-size:16px;line-height:1.7;margin-bottom:36px;">
           ${desc}
         </p>
+
+        ${(window.KXE_videoDetailBlock ? window.KXE_videoDetailBlock(videoSrc) : '')}
 
         <div style="background:rgba(255,255,255,0.04);border-radius:16px;padding:24px;border:1px solid rgba(255,255,255,0.1);display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:20px;">
           <div>
@@ -1963,14 +1955,6 @@ window.handleMenuNav = function(e, targetId, fallbackUrl) {
   }
   if (typeof window.updateBackBtnVisibility === 'function') window.updateBackBtnVisibility();
 
-  if (targetId === 'sec-services' || targetId === 'services-section') {
-    if (typeof window.selectBook === 'function') {
-      window.selectBook('services');
-      if (typeof window.updateBackBtnVisibility === 'function') window.updateBackBtnVisibility();
-      return;
-    }
-  }
-
   const target = document.getElementById(targetId);
   if (target) {
     setTimeout(() => {
@@ -1986,6 +1970,8 @@ window.handleMenuNav = function(e, targetId, fallbackUrl) {
     }, 120);
   } else if (fallbackUrl) {
     window.location.href = fallbackUrl;
+  } else if (targetId === 'sec-services' || targetId === 'services-section') {
+    window.location.href = '/services';
   }
 };
 

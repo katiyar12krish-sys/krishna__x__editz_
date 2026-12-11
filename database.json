@@ -123,6 +123,48 @@
       "pageviews": 3,
       "first_visit": "2026-11-02T05:07:35.827Z",
       "last_visit": "2026-11-02T05:17:09.588Z"
+    },
+    {
+      "id": 6,
+      "visitor_token": "127.0.0.1_Windows",
+      "date": "2026-12-08",
+      "ip": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Freebuff/0.0.209 Chrome/156.0.8078.109 Electron/45.5.0 Safari/537.36",
+      "device_type": "💻 Desktop (Windows)",
+      "browser": "Chrome",
+      "screen_res": "Unknown",
+      "referrer": "Direct Visit",
+      "pageviews": 25,
+      "first_visit": "2026-12-08T08:54:11.569Z",
+      "last_visit": "2026-12-08T10:42:51.866Z"
+    },
+    {
+      "id": 7,
+      "visitor_token": "127.0.0.1_Windows",
+      "date": "2026-12-10",
+      "ip": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Freebuff/0.0.209 Chrome/156.0.8078.109 Electron/45.5.0 Safari/537.36",
+      "device_type": "💻 Desktop (Windows)",
+      "browser": "Chrome",
+      "screen_res": "Unknown",
+      "referrer": "Direct Visit",
+      "pageviews": 80,
+      "first_visit": "2026-12-10T09:25:17.403Z",
+      "last_visit": "2026-12-10T20:40:32.611Z"
+    },
+    {
+      "id": 8,
+      "visitor_token": "127.0.0.1_Windows",
+      "date": "2026-12-11",
+      "ip": "127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Freebuff/0.0.211 Chrome/156.0.8078.109 Electron/45.5.0 Safari/537.36",
+      "device_type": "💻 Desktop (Windows)",
+      "browser": "Chrome",
+      "screen_res": "Unknown",
+      "referrer": "Direct Visit",
+      "pageviews": 10,
+      "first_visit": "2026-12-11T08:14:41.578Z",
+      "last_visit": "2026-12-11T13:26:24.278Z"
     }
   ],
   "reviews": [

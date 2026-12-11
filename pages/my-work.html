@@ -1,16 +1,17 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+  <script>try{var t=localStorage.getItem("kxe-theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){document.documentElement.setAttribute("data-theme","dark");}</script>
+<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  <meta name="theme-color" content="#16130e">
+  <meta name="theme-color" content="#30383b">
   <meta name="description" content="KRISHNA X EDITZ — Verified Delivered Portfolio. Explore Krishna's real delivered video edits across 4K cinema, high-retention viral reels, and music storytelling.">
   <title>My Work &amp; Curated Showcase — KRISHNA X EDITZ</title>
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/studio-interactive.css">
+  <link rel="stylesheet" href="../assets/studio-interactive.css?v=20261211a">
 
   <style>
     :root {
@@ -122,6 +123,8 @@
       box-shadow: 0 4px 18px rgba(245, 158, 11, 0.45);
     }
   </style>
+  <link rel="stylesheet" href="../assets/pro-studio.css">
+  <link rel="stylesheet" href="../assets/kxe-theme.css?v=20261210g">
 </head>
 <body>
 
@@ -208,8 +211,8 @@
       <!-- FILTER TABS -->
       
       <div class="filter-tabs-row">
-        <button type="button" class="port-tab-btn" onclick="filterRealProjects('latest', this)">&#10024; Newly Added (7)</button>
-        <button type="button" class="port-tab-btn active" onclick="filterRealProjects('all', this)">All Real Projects (26)</button>
+        <button type="button" class="port-tab-btn" onclick="filterRealProjects('latest', this)">&#10024; Newly Added (12)</button>
+        <button type="button" class="port-tab-btn active" onclick="filterRealProjects('all', this)">All Real Projects (31)</button>
         <button type="button" class="port-tab-btn" onclick="filterRealProjects('viral', this)">Viral Reels &amp; Shorts</button>
         <button type="button" class="port-tab-btn" onclick="filterRealProjects('cinematic', this)">4K Films &amp; Cinematic (7)</button>
         <button type="button" class="port-tab-btn" onclick="filterRealProjects('music', this)">Music &amp; Beat Sync</button>
@@ -219,10 +222,85 @@
 
       <!-- REAL WORKS UNIFORM GRID -->
       <div class="real-works-grid" id="realWorksGrid">
+        <!-- 0A. SOREXA INDIA BRAND CAMPAIGN (BEST AD EDIT) -->
+        <div class="real-work-card" data-category="commercial latest featured" onclick="openTheaterVideo('Sorexa Technologies &mdash; India Commercial Campaign', 'Official India commercial campaign for Sorexa Technologies. Premium product storytelling, crisp 3D motion graphics, and high-conversion brand pacing &mdash; the best Sorexa ad edit till date.', '/assets/work_sorexa_india_1080p.mp4', 'Global Commercial &amp; Brand Expansion', '&#9889; SOREXA INDIA AD &#9889;')">
+          <div class="real-work-thumb">
+            <video src="/assets/work_sorexa_india_1080p.mp4" poster="/assets/thumb_work_sorexa_india.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
+            <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
+              &#9889; SOREXA INDIA AD &#9889;
+            </div>
+            <div style="position:absolute;bottom:10px;right:10px;padding:3px 8px;border-radius:6px;background:rgba(0,0,0,0.85);color:#FFF;font-size:10px;font-weight:700;">
+              9:16 4K India Ad
+            </div>
+          </div>
+          <div class="real-work-body">
+            <div>
+              <div style="font-size:11px;font-weight:800;color:var(--gold-neon);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Commercial &amp; Brand Ads</div>
+              <h3 class="real-work-title">Sorexa Technologies &mdash; India Brand Campaign (4K)</h3>
+              <p class="real-work-desc">Official India commercial campaign for Sorexa Technologies, premium product storytelling, crisp 3D motion graphics, and high-conversion brand pacing by Krishna Katiyar.</p>
+            </div>
+            <div class="real-work-footer">
+              <span style="color:#10B981;font-weight:800;font-size:11.5px;">&#10003; Krishna Master Edit</span>
+              <span style="color:#F59E0B;font-weight:800;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;">Open Theater &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 0B. BADMASHI VOL. 2 (HARD GANG ATTITUDE) -->
+        <div class="real-work-card" data-category="viral latest featured" onclick="openTheaterVideo('Badmashi Attitude &mdash; Hard Gang Street Edit (Vol. 2)', 'Hard-hitting gang attitude edit with dark film contrast, heavy bass drops, sharp cut-to-beat pacing, and bold badmashi typography.', '/assets/work_badmashi_vol2_1080p.mp4', 'Viral Street Attitude &amp; Flex', '&#128128; BADMASHI VOL. 2 &#128128;')">
+          <div class="real-work-thumb">
+            <video src="/assets/work_badmashi_vol2_1080p.mp4" poster="/assets/thumb_work_badmashi_vol2.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
+            <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(168,85,247,0.4);color:#C084FC;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
+              &#128128; BADMASHI VOL. 2
+            </div>
+            <div style="position:absolute;bottom:10px;right:10px;padding:3px 8px;border-radius:6px;background:rgba(0,0,0,0.85);color:#FFF;font-size:10px;font-weight:700;">
+              9:16 Gang Attitude
+            </div>
+          </div>
+          <div class="real-work-body">
+            <div>
+              <div style="font-size:11px;font-weight:800;color:#C084FC;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Street Badmashi &bull; Krishna</div>
+              <h3 class="real-work-title">Badmashi Attitude &mdash; Hard Gang Street Edit</h3>
+              <p class="real-work-desc">Hard-hitting gang attitude edit with dark film contrast, heavy bass drops, sharp cut-to-beat pacing, and bold badmashi typography.</p>
+            </div>
+            <div class="real-work-footer">
+              <span style="color:#10B981;font-weight:800;font-size:11.5px;">&#10003; Krishna Master Edit</span>
+              <span style="color:#F59E0B;font-weight:800;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;">Open Theater &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 0C. ALFAZ x ISHQ SUFIYANA (DEBOLINA DAS) -->
+        <div class="real-work-card" data-category="music latest featured" onclick="openTheaterVideo('Alfaz &times; Ishq Sufiyana &mdash; Debolina Das Cinematic Edit', 'Soulful romantic edit on Alfaz x Ishq Sufiyana. Soft film grading, smooth slow-motion, poetic framing, and clean emotional pacing.', '/assets/work_alfaz_ishq_sufiyana_1080p.mp4', 'Romantic Aesthetic &bull; Debolina Das', '&#10024; ALFAZ &times; ISHQ SUFIYANA &#10024;')">
+          <div class="real-work-thumb">
+            <video src="/assets/work_alfaz_ishq_sufiyana_1080p.mp4" poster="/assets/thumb_work_alfaz_ishq_sufiyana.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
+            <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(236,72,153,0.4);color:#F472B6;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
+              &#10024; ALFAZ &times; ISHQ SUFIYANA
+            </div>
+            <div style="position:absolute;bottom:10px;right:10px;padding:3px 8px;border-radius:6px;background:rgba(0,0,0,0.85);color:#FFF;font-size:10px;font-weight:700;">
+              9:16 Romantic Edit
+            </div>
+          </div>
+          <div class="real-work-body">
+            <div>
+              <div style="font-size:11px;font-weight:800;color:#F472B6;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Music &amp; Beat Sync &bull; Debolina Das</div>
+              <h3 class="real-work-title">Alfaz &times; Ishq Sufiyana &mdash; Cinematic Edit</h3>
+              <p class="real-work-desc">Soulful romantic edit on Alfaz x Ishq Sufiyana with soft film grading, smooth slow-motion, poetic framing, and clean emotional pacing.</p>
+            </div>
+            <div class="real-work-footer">
+              <span style="color:#10B981;font-weight:800;font-size:11.5px;">&#10003; Krishna Master Edit</span>
+              <span style="color:#F59E0B;font-weight:800;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;">Open Theater &rarr;</span>
+            </div>
+          </div>
+        </div>
+
         <!-- 1. SOREXA MALAYSIA BRAND CAMPAIGN -->
         <div class="real-work-card" data-category="commercial latest featured" onclick="openTheaterVideo('Sorexa Technologies &mdash; Malaysia Commercial Campaign', 'Official commercial campaign for Sorexa Technologies Malaysia, high-conversion visual storytelling, custom software solutions, POS billing, and 3D motion graphics.', '/assets/work_sorexa_malaysia.mp4', 'Global Commercial & Brand Expansion', '&#9889; SOREXA MALAYSIA AD &#9889;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_sorexa_malaysia.mp4" poster="/assets/thumb_work_sorexa_malaysia.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_sorexa_malaysia.mp4" poster="/assets/thumb_work_sorexa_malaysia.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#9889; SOREXA MALAYSIA AD &#9889;
@@ -247,7 +325,7 @@
         <!-- 1. SOREXA SOUTH AFRICA BRAND CAMPAIGN -->
         <div class="real-work-card" data-category="commercial latest featured" onclick="openTheaterVideo('Sorexa Technologies &mdash; South Africa Enterprise Campaign', 'Official enterprise commercial for Sorexa Technologies South Africa, delivering high-conversion visual storytelling, custom software solutions, CRM systems, and motion branding.', '/assets/work_sorexa_south_africa.mp4', 'Global Commercial & AI Logistics', '&#9889; SOREXA GLOBAL AD &#9889;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_sorexa_south_africa.mp4" poster="/assets/thumb_work_sorexa_south_africa.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_sorexa_south_africa.mp4" poster="/assets/thumb_work_sorexa_south_africa.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#9889; SOREXA GLOBAL AD &#9889;
@@ -272,7 +350,7 @@
         <!-- 2. SOREXA NIGERIA COMMERCIAL CAMPAIGN -->
         <div class="real-work-card" data-category="commercial latest featured" onclick="openTheaterVideo('Sorexa Technologies &mdash; Nigeria Commercial Campaign', 'Official commercial campaign for Sorexa Technologies Nigeria, delivering high-conversion visual storytelling, custom software solutions, fintech systems, and dynamic 3D motion graphics.', '/assets/work_sorexa_nigeria.mp4', 'Fintech Commercial & AI Systems', '&#9889; SOREXA NIGERIA AD &#9889;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_sorexa_nigeria.mp4" poster="/assets/thumb_work_sorexa_nigeria.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_sorexa_nigeria.mp4" poster="/assets/thumb_work_sorexa_nigeria.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#9889; SOREXA NIGERIA AD &#9889;
@@ -297,7 +375,7 @@
         <!-- 2. MOHABBATEIN FARAZ - MAHINDRA THAR -->
         <div class="real-work-card" data-category="viral latest featured" onclick="openTheaterVideo('Mohabbatein Faraz &mdash; Mahindra Thar Night Vibes', 'Cinematic midnight 4x4 Thar aesthetics with glowing headlights, Urdu poetic typography (محبتیں فراز), custom sound foley, and moody DaVinci color grading.', '/assets/work_thar_mohabbatein.mp4', 'Viral Aesthetic & Urdu Poetry', '&#128293; MOODY 4K THAR &#128293;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_thar_mohabbatein.mp4" poster="/assets/thumb_work_thar_mohabbatein.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_thar_mohabbatein.mp4" poster="/assets/thumb_work_thar_mohabbatein.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#128293; MOODY 4K THAR &#128293;
@@ -322,7 +400,7 @@
         <!-- 3. YAAR ANMULLE - FRIENDS BROTHERHOOD -->
         <div class="real-work-card" data-category="viral latest featured" onclick="openTheaterVideo('Yaar Anmulle &mdash; Friends Brotherhood Squad Reel', 'High-octane pacing, negative-glow flash transitions, bass-drop impact cuts, and authentic squad camaraderie edit.', '/assets/work_friends_brotherhood.mp4', 'Campus Camaraderie & Brotherhood', '&#9889; BROTHERHOOD SQUAD &#9889;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_friends_brotherhood.mp4" poster="/assets/thumb_work_friends_brotherhood.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_friends_brotherhood.mp4" poster="/assets/thumb_work_friends_brotherhood.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#9889; BROTHERHOOD SQUAD &#9889;
@@ -347,7 +425,7 @@
         <!-- 4. TOSE NAINA - SLOW MOTION PAHADI DANCE -->
         <div class="real-work-card" data-category="travel viral latest featured" onclick="openTheaterVideo('Tose Naina &mdash; Slow Motion Pahadi Cultural Dance', 'Traditional Uttarakhand stage performance featuring graceful Pahadi folk choreography in royal blue attire, 60FPS optical flow slow-motion, and emotional pacing to Tose Naina.', '/assets/work_tose_naina_pahadan.mp4', 'Himalayan Culture & Dance', '&#127956; HIMALAYAN CULTURAL DANCE &#127956;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_tose_naina_pahadan.mp4" poster="/assets/thumb_work_tose_naina_pahadan.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_tose_naina_pahadan.mp4" poster="/assets/thumb_work_tose_naina_pahadan.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#127956; HIMALAYAN CULTURAL DANCE &#127956;
@@ -372,7 +450,7 @@
         <!-- 5. VITAMIN P - PAHADAN FOLK DANCE -->
         <div class="real-work-card" data-category="travel viral latest featured" onclick="openTheaterVideo('Vitamin P &mdash; Pahadan Himalayan Folk Dance', 'Himalayan cultural rhythm edit featuring Vitamin P mountain humor and high-energy Uttarakhand folk dance on the Himalayan backdrop stage.', '/assets/work_vitamin_p_pahadan.mp4', 'Pahadi Folk & Mountain Culture', '&#10024; PAHADAN FOLK VIBES &#10024;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_vitamin_p_pahadan.mp4" poster="/assets/thumb_work_vitamin_p_pahadan.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_vitamin_p_pahadan.mp4" poster="/assets/thumb_work_vitamin_p_pahadan.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#10024; PAHADAN FOLK VIBES &#10024;
@@ -397,7 +475,7 @@
         <!-- 6. BALMIKI JAYANTI MAHOTSAV -->
         <div class="real-work-card" data-category="documentary viral latest featured" onclick="openTheaterVideo('Balmiki Jayanti Mahotsav &mdash; Divine Festival Shobha Yatra', 'Vibrant night celebration of Maharshi Valmiki Jayanti with ceremonial ribbons, flower showers, devotional atmosphere, and dynamic festive audio sync.', '/assets/work_balmiki_jayanti.mp4', 'Devotional Festival & Documentary', '&#128305; FESTIVAL DEVOTIONAL &#128305;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_balmiki_jayanti.mp4" poster="/assets/thumb_work_balmiki_jayanti.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_balmiki_jayanti.mp4" poster="/assets/thumb_work_balmiki_jayanti.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#128305; FESTIVAL DEVOTIONAL &#128305;
@@ -422,7 +500,7 @@
         <!-- 7. FLEXX & MAFIA ATTITUDE GANG EDIT -->
         <div class="real-work-card" data-category="viral latest featured" onclick="openTheaterVideo('Flexx &amp; Mafia Attitude &mdash; Gang Badmashi Street Edit', 'Night street squad flex featuring viral attitude hook (Jis din hamse bhidoge...), high-impact bass drops, dark film contrast, and sharp aggressive pacing.', '/assets/work_gang_badmashi_flex.mp4', 'Viral Street Attitude & Flex', '&#128128; MAFIA ATTITUDE FLEXX &#128128;')">
           <div class="real-work-thumb">
-            <video src="/assets/work_gang_badmashi_flex.mp4" poster="/assets/thumb_work_gang_badmashi_flex.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
+            <video src="/assets/work_gang_badmashi_flex.mp4" poster="/assets/thumb_work_gang_badmashi_flex.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()">
             <span class="badge-new-pill" style="position: absolute; top: 10px; right: 10px; padding: 4px 10px; border-radius: 999px; background: rgba(16, 185, 129, 0.95); color: #FFF; font-size: 10px; font-weight: 900; letter-spacing: 0.1em; text-transform: uppercase; z-index: 5; box-shadow: 0 4px 12px rgba(16, 185, 129, 0.45); border: 1px solid rgba(255, 255, 255, 0.25);">NEW</span></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               &#128128; MAFIA ATTITUDE FLEXX &#128128;
@@ -445,7 +523,7 @@
         </div>
         <div class="real-work-card" data-category="cinematic travel music" onclick="openTheaterVideo('Nazar-e-Khaas — 4K UHD Poetic Cinematography & Color Symphony', 'A cinematic widescreen masterpiece blending delicate film emulation LUTs, natural landscape framing, paper-foley acoustic design, and heart-tugging melody pacing. Mastered in full 4K 60FPS clarity.', '/assets/work_nazar_cinematic_1080p.mp4', 'Cinematic Film & Color Master', '✦ 4K UHD POETIC CINEMA ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_nazar_cinematic_1080p.mp4" poster="/assets/thumb_work_nazar_cinematic.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_nazar_cinematic_1080p.mp4" poster="/assets/thumb_work_nazar_cinematic.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ 4K UHD POETIC CINEMA ✦
             </div>
@@ -467,7 +545,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('Unfiltered Chaos & Brotherhood — High-Retention Dynamic Reel', 'A fast-paced, high-retention lifestyle reel celebrating raw camaraderie and spontaneous brotherhood. Engineered with punchy comedic timing, rhythmic beat cuts, crystal-clear 4K vertical grading, and relatable narrative pacing.', '/assets/work_friends_chaos_1080p.mp4', 'Relatable Lifestyle Reel', '🔥 VIRAL • Friends & Banter ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_friends_chaos_1080p.mp4" poster="/assets/thumb_work_friends_chaos.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_friends_chaos_1080p.mp4" poster="/assets/thumb_work_friends_chaos.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               🔥 VIRAL • Friends & Banter ✦
             </div>
@@ -489,7 +567,7 @@
         </div>
         <div class="real-work-card" data-category="music" onclick="openTheaterVideo('American Dream / Unamerican Girls — Ultra-Clean Dynamic Velocity Edit', 'A high-impact and ultra-clean master showcase edit set to the infectious upbeat groove of American Dream / Unamerican Girls. Crafted with razor-sharp frame transitions, rhythmic whip pans, punchy bass sync, crystal cinematic color grade, and flawless visual retention.', '/assets/work_unamerican_girls_1080p.mp4', 'Viral Reels & Music Edits', '🔥 NEW • Clean Master Edit ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_unamerican_girls_1080p.mp4" poster="/assets/thumb_work_unamerican_girls.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_unamerican_girls_1080p.mp4" poster="/assets/thumb_work_unamerican_girls.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               🔥 NEW • Clean Master Edit ✦
             </div>
@@ -511,7 +589,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('Grind With Me — Viral Instagram Aesthetic Motion Blur Edit', 'A viral Instagram sensation edit set to the trending sound Grind With Me by Pretty Ricky. Engineered with seductive optical-flow slow-motion ramps, atmospheric motion blur whip transitions, deep bass drops, and an unmatched hypnotic visual aesthetic designed to stop the scroll.', '/assets/work_grind_viral_1080p.mp4', 'Trending Instagram Reel', '👑 TRENDING • Viral Instagram Edit ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_grind_viral_1080p.mp4" poster="/assets/thumb_work_grind_viral.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_grind_viral_1080p.mp4" poster="/assets/thumb_work_grind_viral.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               👑 TRENDING • Viral Instagram Edit ✦
             </div>
@@ -533,7 +611,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('The Sovereign Stride — Dark Cinematic Attitude & Drill Velocity', 'A razor-sharp gangster aesthetic master edit featuring bold typography overlays, aggressive frame-snapping transitions, analog camera shutter SFX, and a crushing dark bassline tailored for maximum alpha energy.', '/assets/work_gangster_attitude_1080p.mp4', 'Dark Gangster Attitude', '⚡ DOMINANCE • Gangster Drill ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_gangster_attitude_1080p.mp4" poster="/assets/thumb_work_gangster_attitude.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_gangster_attitude_1080p.mp4" poster="/assets/thumb_work_gangster_attitude.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ⚡ DOMINANCE • Gangster Drill ✦
             </div>
@@ -555,7 +633,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('The Syndicate Trade — Gritty Underworld Dialogue & Bass Impact', 'A raw, heavy-hitting gangster reel centered on intense underworld dialogue delivery. Synced with rapid velocity speed ramps, aggressive bass kicks, and high-contrast neo-noir color grading.', '/assets/work_gangster_mafia_1080p.mp4', 'Underworld Dialogue Reel', '👑 MAFIA • Underworld Energy ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_gangster_mafia_1080p.mp4" poster="/assets/thumb_work_gangster_mafia.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_gangster_mafia_1080p.mp4" poster="/assets/thumb_work_gangster_mafia.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               👑 MAFIA • Underworld Energy ✦
             </div>
@@ -577,7 +655,7 @@
         </div>
         <div class="real-work-card" data-category="cinematic travel" onclick="openTheaterVideo('Bhimtal Lake Odyssey — 4K UHD Cinematic Shoot & Color Master', 'Shot on location and master-graded by Krishna at Bhimtal Lake, Uttarakhand. Featuring tranquil lake reflections, cinematic aerial framing, advanced color grading, and pristine 4K 60FPS clarity.', '/assets/work_bhimtal_1080p.mp4', 'Location Shoot & Master Edit', '✦ 4K UHD Lake Masterpiece ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_bhimtal_1080p.mp4" poster="/assets/thumb_work_bhimtal.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_bhimtal_1080p.mp4" poster="/assets/thumb_work_bhimtal.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ 4K UHD Lake Masterpiece ✦
             </div>
@@ -599,7 +677,7 @@
         </div>
         <div class="real-work-card" data-category="cinematic music travel" onclick="openTheaterVideo('Kalyani Nature Symphony — Cinematic Shoot & Slowmotion Flow', 'Shot and edited entirely by Krishna, this cinematic nature edit synchronizes lush green landscapes and crystal water drops to the rhythm of Kalyani Remix. Featuring silk-smooth 60FPS optical slowmotion in true 4K UHD.', '/assets/work_kalyani_1080p.mp4', 'Nature Shoot & Color Grading', '✦ 4K UHD Nature Masterpiece ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_kalyani_1080p.mp4" poster="/assets/thumb_work_kalyani.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_kalyani_1080p.mp4" poster="/assets/thumb_work_kalyani.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ 4K UHD Nature Masterpiece ✦
             </div>
@@ -621,7 +699,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('Khamoshiyan — High-Octane Fast Beat Sync & Velocity Transitions', 'An electrifying, high-energy transition reel set to Khamoshiyan. Engineered with precision beat-matched velocity ramps, seamless whip pans, aggressive motion blurs, punchy color pops, and high retention pacing.', '/assets/work_khamoshi_1080p.mp4', 'Fast Beat Transitions', '✦ 4K 60FPS Hyper Velocity ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_khamoshi_1080p.mp4" poster="/assets/thumb_work_khamoshi.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_khamoshi_1080p.mp4" poster="/assets/thumb_work_khamoshi.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ 4K 60FPS Hyper Velocity ✦
             </div>
@@ -643,7 +721,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('Mountain Therapy — Soulful Slowmotion & Sunset Moods', 'A deeply calming cinematic therapy reel set against majestic misty mountain peaks with friends. Featuring soothing optical flow slowmotion at ultra-smooth 60FPS, rich earthy film color grade, and peaceful acoustic harmony.', '/assets/work_therapy_1080p.mp4', 'Mountain Therapy & Vibe', '✦ Visual Therapy & Slowmo ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_therapy_1080p.mp4" poster="/assets/thumb_work_therapy.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_therapy_1080p.mp4" poster="/assets/thumb_work_therapy.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ Visual Therapy & Slowmo ✦
             </div>
@@ -665,7 +743,7 @@
         </div>
         <div class="real-work-card" data-category="cinematic music" onclick="openTheaterVideo('Sahiba — Cinematic Shoot & Narrative Music Edit', 'A soulful, cinema-grade music video shoot and edit set to Sahiba. Featuring delicate poetic pacing, natural lighting cinematography, warm film emulation tones, and emotional resonance.', '/assets/work_sahiba_1080p.mp4', 'Music Video & Direction', '✦ 4K Cinematic Master ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_sahiba_1080p.mp4" poster="/assets/thumb_work_sahiba.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_sahiba_1080p.mp4" poster="/assets/thumb_work_sahiba.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ 4K Cinematic Master ✦
             </div>
@@ -687,7 +765,7 @@
         </div>
         <div class="real-work-card" data-category="cinematic travel" onclick="openTheaterVideo('Shyamlatal Serenity — 4K Cinematic Travel & Nature Film', 'Shot on location and color-graded to perfection at pristine Shyamlatal lake. Breathtaking landscape framing, tranquil pacing, atmospheric sound foley, and rich natural earth grading.', '/assets/work_shyamlatal_1080p.mp4', 'Travel & Cinematic Shoot', '✦ Cinematic Nature Odyssey ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_shyamlatal_1080p.mp4" poster="/assets/thumb_work_shyamlatal.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_shyamlatal_1080p.mp4" poster="/assets/thumb_work_shyamlatal.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ Cinematic Nature Odyssey ✦
             </div>
@@ -709,7 +787,7 @@
         </div>
         <div class="real-work-card" data-category="cinematic" onclick="openTheaterVideo('Sample for Long Video Edits — Pacing & B-Roll Structure', 'A sample demonstration edit specifically crafted for long videos and YouTube content. Showcases clean narrative pacing, smooth B-roll integration, high viewer retention cuts, and balanced audio mixing.', '/assets/work_long_sample_1080p.mp4', 'Long Video Edit Sample', '✦ Long Video Edit Sample ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_long_sample_1080p.mp4" poster="/assets/thumb_work_long_sample.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_long_sample_1080p.mp4" poster="/assets/thumb_work_long_sample.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ Long Video Edit Sample ✦
             </div>
@@ -731,7 +809,7 @@
         </div>
         <div class="real-work-card" data-category="cinematic music" onclick="openTheaterVideo('Raanjhanaa — Cinematic 4K Film Master', 'A breathtaking cinematic film edit set to Raanjhanaa in pristine 3840x2160 4K UHD at ultra-smooth 60FPS. Featuring atmospheric film emulation, emotive color grading, rhythmically timed motion dynamics, and deeply immersive audio.', '/assets/work_ranjhana_1080p.mp4', 'Cinematic Film Edit', '✦ 4K 60FPS Masterpiece ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_ranjhana_1080p.mp4" poster="/assets/thumb_work_ranjhana.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_ranjhana_1080p.mp4" poster="/assets/thumb_work_ranjhana.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ 4K 60FPS Masterpiece ✦
             </div>
@@ -753,7 +831,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('Ganesh Chaturthi — High-Energy Festival Celebration Reel', 'High-energy festive celebration reel featuring energetic beat-matched transitions, vibrant colors, festive music synchronization, and dynamic crowd moments.', '/assets/work_ganesh_1080p.mp4', 'Festival Celebration Reel', '✦ Festival Celebration Reel ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_ganesh_1080p.mp4" poster="/assets/thumb_work_ganesh.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_ganesh_1080p.mp4" poster="/assets/thumb_work_ganesh.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ Festival Celebration Reel ✦
             </div>
@@ -775,7 +853,7 @@
         </div>
         <div class="real-work-card" data-category="commercial" onclick="openTheaterVideo('Apex Corporate Brand Showcase', 'A sleek, authoritative company brand commercial edit featuring precision pacing, cinematic title cards, enterprise-grade color grading, and razor-sharp sound design built for maximum brand credibility.', '/assets/work_company_1080p.mp4', 'Corporate Brand Commercial', '✦ Corporate Showcase ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_company_1080p.mp4" poster="/assets/thumb_work_company.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_company_1080p.mp4" poster="/assets/thumb_work_company.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ Corporate Showcase ✦
             </div>
@@ -797,7 +875,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('Neon Vibe — Cinematic Birthday Celebration', 'High-energy celebration reel featuring seamless speed ramps, vibrant neon glows, beat-matched transitions, and infectious cinematic rhythm that captures every electric moment.', '/assets/work_birthday_1080p.mp4', 'Birthday Celebration Reel', '✦ Speed Ramp & VFX ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_birthday_1080p.mp4" poster="/assets/thumb_work_birthday.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_birthday_1080p.mp4" poster="/assets/thumb_work_birthday.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ Speed Ramp & VFX ✦
             </div>
@@ -819,7 +897,7 @@
         </div>
         <div class="real-work-card" data-category="viral" onclick="openTheaterVideo('Relentless Beast — Gym Motivation Edit', 'Aggressive, high-octane workout edit engineered with hard-hitting bass drops, dynamic punch-ins, motion blur whip pans, and intense film grain aesthetics to ignite unstoppable energy.', '/assets/work_gym_1080p.mp4', 'Gym Motivation Edit', '✦ High-Octane Retention ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_gym_1080p.mp4" poster="/assets/thumb_work_gym.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_gym_1080p.mp4" poster="/assets/thumb_work_gym.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ High-Octane Retention ✦
             </div>
@@ -841,7 +919,7 @@
         </div>
         <div class="real-work-card" data-category="commercial" onclick="openTheaterVideo('Compassion in Motion — Feeding the Needy & Rescuing Stray Lives', 'A deeply moving and heartfelt social documentary story capturing a young girl distributing warm meals to the homeless and feeding hungry stray animals on the streets. Crafted with uplifting warm tones, emotional narrative rhythm, and soul-stirring audio atmosphere.', '/assets/work_charity_1080p.mp4', 'Social Documentary Story', '✦ Heartfelt Storytelling ✦')">
           <div class="real-work-thumb">
-            <video src="/assets/work_charity_1080p.mp4" poster="/assets/thumb_work_charity.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+            <video src="/assets/work_charity_1080p.mp4" poster="/assets/thumb_work_charity.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
             <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
               ✦ Heartfelt Storytelling ✦
             </div>
@@ -895,7 +973,7 @@
           <div class="perm-client-card active" id="permCard-sorexa" onclick="selectPermanentClient('sorexa')" style="cursor: pointer; position: relative; background: rgba(26, 20, 14, 0.95); border: 2px solid #F59E0B; border-radius: 20px; padding: 24px 20px; transition: all 300ms ease; box-shadow: 0 10px 30px rgba(245, 158, 11, 0.25);">
             <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px;">
               <span style="display: inline-block; padding: 4px 10px; border-radius: 999px; background: rgba(245, 158, 11, 0.15); border: 1px solid #F59E0B; color: #FBBF24; font-size: 10px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase;">
-                &#9889; 3 Global Ads (Malaysia, South Africa &amp; Nigeria)
+                &#9889; 4 Global Ads (Malaysia, South Africa, Nigeria &amp; India)
               </span>
               <span style="color: #10B981; font-size: 11.5px; font-weight: 800; display: flex; align-items: center; gap: 5px;">
                 <span style="width: 7px; height: 7px; border-radius: 50%; background: #10B981; display: inline-block; box-shadow: 0 0 8px #10B981;"></span> Active Retainer
@@ -967,10 +1045,10 @@
               </div>
             </div>
             <p style="color: #CFC3AC; font-size: 13px; line-height: 1.5; margin-bottom: 14px;">
-              Permanent artist pipeline: American Dream / Unamerican Girls aesthetic showcase with ultra-clean modern color grading.
+              Permanent artist pipeline: Alfaz x Ishq Sufiyana romantic edit and American Dream / Unamerican Girls aesthetic showcase with ultra-clean modern color grading.
             </p>
             <div style="display: flex; align-items: center; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.08); padding-top: 10px;">
-              <span style="color: #F472B6; font-weight: 800; font-size: 12px; letter-spacing: 0.05em;">View Video Vault &rarr;</span>
+              <span style="color: #F472B6; font-weight: 800; font-size: 12px; letter-spacing: 0.05em;">View 2 Videos &rarr;</span>
               <span style="color: var(--muted, #999); font-size: 11px; font-weight: 600;">Dedicated Suite</span>
             </div>
           </div>
@@ -1033,10 +1111,34 @@
 
             <!-- Video Cards Grid for Sorexa -->
             <div id="sorexaVideosGrid" class="real-works-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+              <!-- 0. Sorexa India Ad (BEST EDIT) -->
+              <div class="real-work-card" onclick="openTheaterVideo('Sorexa Technologies &mdash; India Commercial Campaign', 'Official India commercial campaign for Sorexa Technologies. Premium product storytelling, crisp 3D motion graphics, and high-conversion brand pacing &mdash; the best Sorexa ad edit till date.', '/assets/work_sorexa_india_1080p.mp4', 'Enterprise Brand Ad', '&#9889; SOREXA INDIA AD &#9889;')">
+                <div class="real-work-thumb">
+                  <video src="/assets/work_sorexa_india_1080p.mp4" poster="/assets/thumb_work_sorexa_india.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
+                    &#9889; SOREXA INDIA AD &#9889;
+                  </div>
+                  <div style="position:absolute;bottom:10px;right:10px;padding:3px 8px;border-radius:6px;background:rgba(0,0,0,0.85);color:#FFF;font-size:10px;font-weight:700;">
+                    9:16 4K India Ad
+                  </div>
+                </div>
+                <div class="real-work-body">
+                  <div>
+                    <div style="font-size:11px;font-weight:800;color:var(--gold-neon);letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Enterprise Brand Ad</div>
+                    <h3 class="real-work-title">Sorexa Technologies &mdash; India Commercial Campaign</h3>
+                    <p class="real-work-desc">Official India commercial campaign for Sorexa Technologies, premium product storytelling, crisp 3D motion graphics, and high-conversion brand pacing.</p>
+                  </div>
+                  <div class="real-work-footer">
+                    <span style="color:#10B981;font-weight:800;font-size:11.5px;">&#10003; Verified Client Edit</span>
+                    <span style="color:#F59E0B;font-weight:800;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;">Watch Video &rarr;</span>
+                  </div>
+                </div>
+              </div>
+
               <!-- 1. Sorexa Malaysia Ad -->
               <div class="real-work-card" onclick="openTheaterVideo('Sorexa Technologies &mdash; Malaysia Commercial Campaign', 'Official commercial campaign for Sorexa Technologies Malaysia, delivering high-conversion visual storytelling, custom software solutions, CRM systems, and dynamic 3D motion graphics.', '/assets/work_sorexa_malaysia.mp4', 'Enterprise Commercial', '&#9889; SOREXA MALAYSIA AD &#9889;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_sorexa_malaysia.mp4" poster="/assets/thumb_work_sorexa_malaysia.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_sorexa_malaysia.mp4" poster="/assets/thumb_work_sorexa_malaysia.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#9889; SOREXA MALAYSIA AD &#9889;
                   </div>
@@ -1060,7 +1162,7 @@
               <!-- 1. Sorexa South Africa Ad -->
               <div class="real-work-card" onclick="openTheaterVideo('Sorexa Technologies &mdash; South Africa Enterprise Campaign', 'Official enterprise commercial for Sorexa Technologies South Africa, delivering high-conversion visual storytelling, custom software solutions, CRM systems, and motion branding.', '/assets/work_sorexa_south_africa.mp4', 'Enterprise Commercial', '&#9889; SOREXA GLOBAL AD &#9889;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_sorexa_south_africa.mp4" poster="/assets/thumb_work_sorexa_south_africa.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_sorexa_south_africa.mp4" poster="/assets/thumb_work_sorexa_south_africa.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#9889; SOREXA SOUTH AFRICA &#9889;
                   </div>
@@ -1084,7 +1186,7 @@
               <!-- 2. Sorexa Nigeria Ad -->
               <div class="real-work-card" onclick="openTheaterVideo('Sorexa Technologies &mdash; Nigeria Commercial Campaign', 'Official commercial campaign for Sorexa Technologies Nigeria, delivering high-conversion visual storytelling, custom software solutions, fintech systems, and dynamic 3D motion graphics.', '/assets/work_sorexa_nigeria.mp4', 'Enterprise Commercial', '&#9889; SOREXA NIGERIA AD &#9889;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_sorexa_nigeria.mp4" poster="/assets/thumb_work_sorexa_nigeria.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_sorexa_nigeria.mp4" poster="/assets/thumb_work_sorexa_nigeria.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(212,175,55,0.4);color:#FBBF24;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#9889; SOREXA NIGERIA AD &#9889;
                   </div>
@@ -1125,13 +1227,13 @@
               </div>
             </div>
 
-            <!-- Video Cards Grid for Farhan (4 videos) -->
+            <!-- Video Cards Grid for Farhan (5 videos) -->
             <div id="farhanVideosGrid" class="real-works-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;">
               
               <!-- 1. The Syndicate Trade -->
               <div class="real-work-card" onclick="openTheaterVideo('The Syndicate Trade &mdash; Gritty Underworld Dialogue Edit', 'Dark cinematic underworld aesthetic with high-contrast shadows, stylized typography, and tense sound design.', '/assets/work_gangster_mafia_1080p.mp4', 'Gritty Underworld Dialogue', '&#128293; SYNDICATE TRADE &#128293;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_gangster_mafia_1080p.mp4" poster="/assets/thumb_work_gangster_mafia.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_gangster_mafia_1080p.mp4" poster="/assets/thumb_work_gangster_mafia.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(168,85,247,0.4);color:#C084FC;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#128293; FARHAN EDIT #1
                   </div>
@@ -1155,7 +1257,7 @@
               <!-- 2. The Sovereign Stride -->
               <div class="real-work-card" onclick="openTheaterVideo('The Sovereign Stride &mdash; Dark Cinematic Attitude', 'Slow, calculated walk and dark grading with subtle camera push-ins, film grain, and low-frequency bass impact.', '/assets/work_gangster_attitude_1080p.mp4', 'Dark Cinematic Attitude', '&#128293; SOVEREIGN STRIDE &#128293;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_gangster_attitude_1080p.mp4" poster="/assets/thumb_work_gangster_attitude.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_gangster_attitude_1080p.mp4" poster="/assets/thumb_work_gangster_attitude.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(168,85,247,0.4);color:#C084FC;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#128293; FARHAN EDIT #2
                   </div>
@@ -1179,7 +1281,7 @@
               <!-- 3. Flexx & Mafia Attitude -->
               <div class="real-work-card" onclick="openTheaterVideo('Flexx & Mafia Attitude &mdash; Gang Badmashi Street Edit', 'Intense street flex aesthetics with heavy bass drops, dark film contrast grading, dynamic strobe effects, and brotherhood pacing.', '/assets/work_gang_badmashi_flex.mp4', 'Street Attitude & Heavy Bass', '&#128293; BADMASHI STREET &#128293;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_gang_badmashi_flex.mp4" poster="/assets/thumb_work_gang_badmashi_flex.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_gang_badmashi_flex.mp4" poster="/assets/thumb_work_gang_badmashi_flex.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(168,85,247,0.4);color:#C084FC;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#128293; FARHAN EDIT #3
                   </div>
@@ -1203,7 +1305,7 @@
               <!-- 4. Mohabbatein Faraz -->
               <div class="real-work-card" onclick="openTheaterVideo('Mohabbatein Faraz &mdash; Mahindra Thar Night Vibes', 'Cinematic midnight 4x4 Thar aesthetics with glowing headlights, Urdu poetic typography (محبتیں فراز), custom sound foley, and moody DaVinci color grading.', '/assets/work_thar_mohabbatein.mp4', 'Viral Aesthetic & Urdu Poetry', '&#128293; MOODY 4K THAR &#128293;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_thar_mohabbatein.mp4" poster="/assets/thumb_work_thar_mohabbatein.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_thar_mohabbatein.mp4" poster="/assets/thumb_work_thar_mohabbatein.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(168,85,247,0.4);color:#C084FC;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#128293; FARHAN EDIT #4
                   </div>
@@ -1232,7 +1334,7 @@
             <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid rgba(236, 72, 153, 0.3);">
               <div>
                 <div style="color: #F472B6; font-size: 11px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px;">
-                  &#10024; Exclusive Artist Showcase &bull; 1 Featured Edit
+                  &#10024; Exclusive Artist Showcase &bull; 2 Featured Edits
                 </div>
                 <h3 style="font-family: var(--serif, serif); font-size: 26px; color: #FFF; margin: 0;">
                   Debolina Das &mdash; Dedicated Video Vault
@@ -1248,10 +1350,34 @@
             <!-- Video Cards Grid for Debolina -->
             <div id="debolinaVideosGrid" class="real-works-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
               
+              <!-- Alfaz x Ishq Sufiyana -->
+              <div class="real-work-card" onclick="openTheaterVideo('Alfaz &times; Ishq Sufiyana &mdash; Debolina Das Cinematic Edit', 'Soulful romantic edit on Alfaz x Ishq Sufiyana. Soft film grading, smooth slow-motion, poetic framing, and clean emotional pacing.', '/assets/work_alfaz_ishq_sufiyana_1080p.mp4', 'Romantic Aesthetic &bull; Debolina Das', '&#10024; ALFAZ &times; ISHQ SUFIYANA &#10024;')">
+                <div class="real-work-thumb">
+                  <video src="/assets/work_alfaz_ishq_sufiyana_1080p.mp4" poster="/assets/thumb_work_alfaz_ishq_sufiyana.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(236,72,153,0.4);color:#F472B6;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
+                    &#10024; ALFAZ &times; ISHQ SUFIYANA
+                  </div>
+                  <div style="position:absolute;bottom:10px;right:10px;padding:3px 8px;border-radius:6px;background:rgba(0,0,0,0.85);color:#FFF;font-size:10px;font-weight:700;">
+                    9:16 Romantic Edit
+                  </div>
+                </div>
+                <div class="real-work-body">
+                  <div>
+                    <div style="font-size:11px;font-weight:800;color:#F472B6;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Romantic Aesthetic &bull; Debolina Das</div>
+                    <h3 class="real-work-title">Alfaz &times; Ishq Sufiyana &mdash; Cinematic Edit</h3>
+                    <p class="real-work-desc">Soulful romantic edit on Alfaz x Ishq Sufiyana with soft film grading, smooth slow-motion, poetic framing, and clean emotional pacing.</p>
+                  </div>
+                  <div class="real-work-footer">
+                    <span style="color:#10B981;font-weight:800;font-size:11.5px;">&#10003; Krishna Master Edit</span>
+                    <span style="color:#F59E0B;font-weight:800;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;">Watch Video &rarr;</span>
+                  </div>
+                </div>
+              </div>
+
               <!-- American Dream / Unamerican Girls -->
               <div class="real-work-card" onclick="openTheaterVideo('American Dream / Unamerican Girls &mdash; Ultra-Clean Aesthetic Edit', 'High-end aesthetic music edit with clean modern color grading, smooth match-cutting, and stylish typography.', '/assets/work_unamerican_girls_1080p.mp4', 'Modern Aesthetic Fashion', '&#10024; AMERICAN DREAMS &#10024;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_unamerican_girls_1080p.mp4" poster="/assets/thumb_work_unamerican_girls.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_unamerican_girls_1080p.mp4" poster="/assets/thumb_work_unamerican_girls.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(236,72,153,0.4);color:#F472B6;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#10024; DEBOLINA DAS EDIT
                   </div>
@@ -1266,7 +1392,7 @@
                     <p class="real-work-desc">High-end aesthetic music edit with clean modern color grading, smooth match-cutting, and stylish typography.</p>
                   </div>
                   <div class="real-work-footer">
-                    <span style="color:#10B981;font-weight:800;font-size:11.5px;">&#10003; Debolina Master Edit</span>
+                    <span style="color:#10B981;font-weight:800;font-size:11.5px;">&#10003; Krishna Master Edit</span>
                     <span style="color:#F59E0B;font-weight:800;font-size:12px;letter-spacing:0.08em;text-transform:uppercase;">Watch Video &rarr;</span>
                   </div>
                 </div>
@@ -1299,7 +1425,7 @@
               <!-- 1. Ganesh Chaturthi -->
               <div class="real-work-card" onclick="openTheaterVideo('Ganesh Chaturthi &mdash; High-Energy Festival Celebration', 'Dynamic festival reel with heavy dhol beats, festive color grading, crowd energy, and seamless motion cutdowns.', '/assets/work_ganesh_1080p.mp4', 'Devotional Festival', '&#127881; GANESH CHATURTHI &#127881;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_ganesh_1080p.mp4" poster="/assets/thumb_work_ganesh.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_ganesh_1080p.mp4" poster="/assets/thumb_work_ganesh.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(234,88,12,0.4);color:#FB923C;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#9770; JAYANT EDIT #1
                   </div>
@@ -1323,7 +1449,7 @@
               <!-- 2. Raanjhanaa -->
               <div class="real-work-card" onclick="openTheaterVideo('Raanjhanaa &mdash; Cinematic 4K Film Master', 'Soulful Bollywood melodic pacing, dramatic color highlights, and cinematic golden hour skin tones.', '/assets/work_ranjhana_1080p.mp4', 'Cinematic Romance & Melody', '&#10024; GOLDEN HOUR GRADE &#10024;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_ranjhana_1080p.mp4" poster="/assets/thumb_work_ranjhana.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_ranjhana_1080p.mp4" poster="/assets/thumb_work_ranjhana.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(234,88,12,0.4);color:#FB923C;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#9770; JAYANT EDIT #2
                   </div>
@@ -1347,7 +1473,7 @@
               <!-- 3. Sahiba -->
               <div class="real-work-card" onclick="openTheaterVideo('Sahiba &mdash; Cinematic Shoot & Narrative Film', 'Rich emotional storytelling, subtle film halation, analog tone curve, and vintage warmth crafted for Sahiba.', '/assets/work_sahiba_1080p.mp4', 'Cinematic Romance', '&#10024; VINTAGE FILM GRADE &#10024;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_sahiba_1080p.mp4" poster="/assets/thumb_work_sahiba.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_sahiba_1080p.mp4" poster="/assets/thumb_work_sahiba.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(234,88,12,0.4);color:#FB923C;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#9770; JAYANT EDIT #3
                   </div>
@@ -1371,7 +1497,7 @@
               <!-- 4. Balmiki Jayanti -->
               <div class="real-work-card" onclick="openTheaterVideo('Balmiki Jayanti Mahotsav &mdash; Divine Festival Shobha Yatra', 'Vibrant cultural celebration edit featuring divine musical rhythm, ceremonial fire spark transitions, high-saturation color grading, and dynamic street procession energy.', '/assets/work_balmiki_jayanti.mp4', 'Cultural Festival Documentary', '&#128293; DIVINE FESTIVAL &#128293;')">
                 <div class="real-work-thumb">
-                  <video src="/assets/work_balmiki_jayanti.mp4" poster="/assets/thumb_work_balmiki_jayanti.jpg" muted loop playsinline preload="metadata" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
+                  <video src="/assets/work_balmiki_jayanti.mp4" poster="/assets/thumb_work_balmiki_jayanti.jpg" muted loop playsinline preload="none" onmouseover="this.play().catch(function(){})" onmouseout="this.pause()"></video>
                   <div style="position:absolute;top:10px;left:10px;padding:4px 10px;border-radius:999px;background:rgba(0,0,0,0.75);border:1px solid rgba(234,88,12,0.4);color:#FB923C;font-size:10px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;">
                     &#9770; JAYANT EDIT #4
                   </div>
@@ -1451,6 +1577,7 @@
     <p>© 2026 KRISHNA X EDITZ — Master Video Editing &amp; Creative Studio. In Official Collaboration with <a href="https://www.sorexatech.com" target="_blank" rel="noopener noreferrer" style="color: #00F2FE; text-decoration: underline; font-weight: 700;">Sorexa Technologies</a> &amp; <a href="https://www.sorexacrm.in/" target="_blank" rel="noopener noreferrer" style="color: #F59E0B; text-decoration: underline; font-weight: 700;">Sorexa CRM</a> (All-in-One Business Management &amp; POS Billing Software).</p>
   </footer>
 
+  <script src="../assets/kxe-video-details.js"></script>
   <script src="../assets/studio-interactive.js"></script>
   <script>
     function filterRealProjects(cat, btn) {
@@ -1512,6 +1639,7 @@
             </button>
           </div>
         </div>
+        <div id="theaterDetails" class="theater-details-wrap"></div>
       </div>
     </div>
   </div>
@@ -1523,6 +1651,10 @@
       document.getElementById('theaterTitle').textContent = title;
       document.getElementById('theaterDesc').textContent = desc;
       document.getElementById('theaterCategoryBadge').textContent = badgeText || category || 'Cinematic Proof';
+      var detailsEl = document.getElementById('theaterDetails');
+      if (detailsEl) {
+        detailsEl.innerHTML = (window.KXE_videoDetailBlock ? window.KXE_videoDetailBlock(videoSrc) : '');
+      }
       var waLink = document.getElementById('theaterWaBtn');
       if (waLink) {
         waLink.href = 'https://wa.me/918449495147?text=' + encodeURIComponent('Hi Krishna! I want to book a video edit in the style of: ' + title);
@@ -1569,5 +1701,7 @@
     </a>
   </aside>
 
+  <script src="../assets/pro-studio.js" defer></script>
+  <script src="../assets/kxe-theme.js"></script>
 </body>
 </html>
